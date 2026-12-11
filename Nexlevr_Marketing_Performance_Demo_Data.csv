@@ -1,0 +1,1801 @@
+﻿Date,Campaign,Source,Medium,Content,Sessions,Clicks,Conversions,Spend,Revenue
+2026-01-01,Seasonal Promotion,Email,Email,Landing Page,435,242,11,346.1,1638.77
+2026-01-02,Lead Generation,Google,CPC,Social Post,449,171,19,372.9,1886.61
+2026-01-03,Brand Awareness,Google,CPC,Landing Page,808,507,45,437.25,7402.62
+2026-01-04,Brand Awareness,Email,Email,Email Newsletter,239,103,1,312.13,142.99
+2026-01-05,Product Launch,YouTube,Video,Product Video,822,356,8,221.93,543.21
+2026-01-06,Product Launch,Instagram,Paid Social,Social Post,438,276,20,377.03,3033.82
+2026-01-07,Lead Generation,Facebook,Paid Social,Product Video,276,71,0,357.31,0.0
+2026-01-08,Seasonal Promotion,Instagram,Paid Social,Product Video,720,308,16,64.82,2110.69
+2026-01-09,Lead Generation,Facebook,Paid Social,Landing Page,144,75,5,147.22,197.34
+2026-01-10,Lead Generation,Facebook,Paid Social,Social Post,255,102,8,40.36,606.41
+2026-01-11,Product Launch,Facebook,Paid Social,Email Newsletter,183,110,8,369.1,473.69
+2026-01-12,Seasonal Promotion,Google,CPC,Blog Article,153,87,3,232.95,171.26
+2026-01-13,Product Launch,Instagram,Paid Social,Landing Page,216,74,5,53.13,260.55
+2026-01-14,Product Launch,YouTube,Video,Product Video,825,460,27,353.76,3751.63
+2026-01-15,Seasonal Promotion,Facebook,Paid Social,Product Video,144,96,4,148.09,475.95
+2026-01-16,Brand Awareness,Google,CPC,Landing Page,782,461,36,33.1,3838.63
+2026-01-17,Seasonal Promotion,Facebook,Paid Social,Blog Article,635,316,14,267.76,1194.15
+2026-01-18,Brand Awareness,Instagram,Paid Social,Product Video,98,68,6,50.99,633.39
+2026-01-19,Product Launch,Facebook,Paid Social,Social Post,212,92,3,241.49,295.93
+2026-01-20,Seasonal Promotion,Google,CPC,Product Video,757,503,15,62.23,1987.12
+2026-01-21,Brand Awareness,Facebook,Paid Social,Email Newsletter,678,403,15,115.14,606.37
+2026-01-22,Seasonal Promotion,Instagram,Paid Social,Landing Page,384,241,20,429.51,1543.66
+2026-01-23,Lead Generation,Facebook,Paid Social,Product Video,892,240,4,446.68,657.17
+2026-01-24,Lead Generation,Email,Email,Social Post,810,537,34,302.82,3032.13
+2026-01-25,Seasonal Promotion,Google,CPC,Email Newsletter,391,268,7,376.53,400.58
+2026-01-26,Product Launch,Google,CPC,Product Video,571,372,11,353.17,1935.06
+2026-01-27,Product Launch,Facebook,Paid Social,Blog Article,846,257,8,68.0,867.34
+2026-01-28,Brand Awareness,Instagram,Paid Social,Email Newsletter,556,160,17,336.46,918.06
+2026-01-29,Seasonal Promotion,Google,CPC,Social Post,146,50,4,430.7,306.14
+2026-01-30,Product Launch,YouTube,Video,Landing Page,100,48,1,76.05,95.77
+2026-01-31,Brand Awareness,YouTube,Video,Landing Page,228,140,10,22.76,508.26
+2026-02-01,Lead Generation,Email,Email,Product Video,733,224,16,392.47,1959.21
+2026-02-02,Brand Awareness,Facebook,Paid Social,Product Video,839,446,35,117.95,5011.02
+2026-02-03,Product Launch,Email,Email,Social Post,166,36,1,373.73,80.0
+2026-02-04,Lead Generation,Google,CPC,Social Post,570,190,3,24.2,129.1
+2026-02-05,Brand Awareness,Google,CPC,Social Post,123,61,4,153.33,432.63
+2026-02-06,Lead Generation,Email,Email,Social Post,519,144,4,263.49,381.43
+2026-02-07,Brand Awareness,Google,CPC,Blog Article,386,179,6,37.6,1014.61
+2026-02-08,Lead Generation,Google,CPC,Social Post,736,522,54,353.86,2943.54
+2026-02-09,Lead Generation,Instagram,Paid Social,Product Video,501,322,18,293.21,1325.47
+2026-02-10,Product Launch,Google,CPC,Landing Page,215,66,3,157.46,270.07
+2026-02-11,Product Launch,Instagram,Paid Social,Product Video,323,224,23,157.84,2590.68
+2026-02-12,Product Launch,Email,Email,Email Newsletter,245,115,7,334.68,450.44
+2026-02-13,Lead Generation,Instagram,Paid Social,Landing Page,785,197,10,330.69,472.52
+2026-02-14,Seasonal Promotion,YouTube,Video,Blog Article,867,531,38,260.75,4484.09
+2026-02-15,Lead Generation,Facebook,Paid Social,Email Newsletter,508,301,27,275.82,4590.79
+2026-02-16,Lead Generation,Google,CPC,Blog Article,671,359,23,306.99,1917.68
+2026-02-17,Brand Awareness,YouTube,Video,Social Post,705,230,10,83.56,564.29
+2026-02-18,Seasonal Promotion,YouTube,Video,Landing Page,684,393,34,354.43,3553.29
+2026-02-19,Product Launch,Facebook,Paid Social,Email Newsletter,889,505,46,292.13,2423.22
+2026-02-20,Brand Awareness,Instagram,Paid Social,Email Newsletter,526,224,18,214.47,1784.44
+2026-02-21,Brand Awareness,Facebook,Paid Social,Landing Page,833,501,23,397.45,1751.83
+2026-02-22,Brand Awareness,Email,Email,Blog Article,625,337,19,405.21,744.89
+2026-02-23,Lead Generation,Google,CPC,Landing Page,197,118,7,300.48,281.71
+2026-02-24,Brand Awareness,Google,CPC,Blog Article,752,461,22,39.9,3325.07
+2026-02-25,Seasonal Promotion,YouTube,Video,Blog Article,713,397,36,69.34,3893.65
+2026-02-26,Seasonal Promotion,Email,Email,Email Newsletter,150,40,2,132.78,275.87
+2026-02-27,Lead Generation,YouTube,Video,Email Newsletter,581,122,4,399.6,551.56
+2026-02-28,Product Launch,Google,CPC,Blog Article,711,504,34,291.84,4012.0
+2026-03-01,Brand Awareness,Google,CPC,Product Video,855,293,23,297.42,3941.88
+2026-03-02,Product Launch,Google,CPC,Landing Page,646,282,4,135.96,316.73
+2026-03-03,Product Launch,Facebook,Paid Social,Email Newsletter,581,304,15,109.67,1804.57
+2026-03-04,Lead Generation,Facebook,Paid Social,Blog Article,324,141,5,261.11,683.95
+2026-03-05,Product Launch,Instagram,Paid Social,Landing Page,614,215,20,202.67,2515.44
+2026-03-06,Lead Generation,Facebook,Paid Social,Landing Page,742,489,43,362.94,3465.6
+2026-03-07,Seasonal Promotion,Email,Email,Product Video,485,118,4,39.17,302.75
+2026-03-08,Product Launch,Facebook,Paid Social,Blog Article,679,395,9,387.6,800.8
+2026-03-09,Product Launch,Google,CPC,Product Video,572,140,12,448.03,1763.46
+2026-03-10,Lead Generation,Facebook,Paid Social,Email Newsletter,198,77,1,105.94,111.14
+2026-03-11,Seasonal Promotion,Google,CPC,Email Newsletter,216,136,15,380.0,2678.95
+2026-03-12,Seasonal Promotion,Google,CPC,Landing Page,771,172,14,219.16,795.87
+2026-03-13,Product Launch,Google,CPC,Product Video,823,168,5,228.24,600.17
+2026-03-14,Brand Awareness,Facebook,Paid Social,Blog Article,300,191,16,306.54,2329.94
+2026-03-15,Brand Awareness,Google,CPC,Email Newsletter,380,179,11,224.92,1610.96
+2026-03-16,Product Launch,Email,Email,Landing Page,433,215,19,231.99,2129.04
+2026-03-17,Lead Generation,Google,CPC,Blog Article,406,274,16,162.4,1004.52
+2026-03-18,Seasonal Promotion,Google,CPC,Social Post,646,224,7,135.94,958.58
+2026-03-19,Product Launch,Instagram,Paid Social,Email Newsletter,885,456,31,407.95,4324.53
+2026-03-20,Seasonal Promotion,YouTube,Video,Email Newsletter,457,110,9,255.6,1168.6
+2026-03-21,Lead Generation,YouTube,Video,Blog Article,887,298,28,165.72,1482.91
+2026-03-22,Seasonal Promotion,Google,CPC,Email Newsletter,869,619,44,256.63,6657.14
+2026-03-23,Product Launch,YouTube,Video,Landing Page,754,151,3,62.54,398.76
+2026-03-24,Seasonal Promotion,Instagram,Paid Social,Email Newsletter,86,50,1,117.02,125.18
+2026-03-25,Lead Generation,Email,Email,Landing Page,83,38,0,189.59,0.0
+2026-03-26,Product Launch,Instagram,Paid Social,Product Video,420,155,13,271.79,1203.23
+2026-03-27,Lead Generation,Google,CPC,Landing Page,806,227,4,327.17,608.31
+2026-03-28,Seasonal Promotion,YouTube,Video,Product Video,715,182,23,319.88,2790.03
+2026-03-29,Product Launch,Facebook,Paid Social,Landing Page,830,372,9,44.22,578.58
+2026-03-30,Product Launch,Google,CPC,Landing Page,869,318,25,342.1,2835.61
+2026-03-31,Seasonal Promotion,Facebook,Paid Social,Product Video,815,250,16,245.35,2282.18
+2026-01-01,Seasonal Promotion,Instagram,Paid Social,Email Newsletter,100,31,0,395.33,0.0
+2026-01-02,Product Launch,Instagram,Paid Social,Product Video,729,440,24,447.7,3187.6
+2026-01-03,Seasonal Promotion,Email,Email,Social Post,298,83,3,299.02,520.58
+2026-01-04,Lead Generation,Facebook,Paid Social,Social Post,435,87,6,32.87,424.08
+2026-01-05,Lead Generation,Google,CPC,Landing Page,296,103,0,182.26,0.0
+2026-01-06,Seasonal Promotion,Instagram,Paid Social,Landing Page,249,85,4,15.72,205.0
+2026-01-07,Brand Awareness,Email,Email,Blog Article,171,76,3,354.55,470.92
+2026-01-08,Seasonal Promotion,Google,CPC,Product Video,344,107,8,114.29,663.65
+2026-01-09,Product Launch,YouTube,Video,Blog Article,485,274,4,75.12,672.92
+2026-01-10,Product Launch,Google,CPC,Social Post,234,46,1,120.11,117.54
+2026-01-11,Seasonal Promotion,Instagram,Paid Social,Social Post,485,311,18,351.23,2862.83
+2026-01-12,Brand Awareness,Google,CPC,Product Video,833,354,37,172.27,5657.6
+2026-01-13,Seasonal Promotion,Facebook,Paid Social,Email Newsletter,172,51,2,48.98,78.65
+2026-01-14,Seasonal Promotion,Facebook,Paid Social,Product Video,95,26,3,336.28,242.96
+2026-01-15,Brand Awareness,YouTube,Video,Landing Page,273,70,4,235.67,715.23
+2026-01-16,Brand Awareness,Google,CPC,Social Post,93,67,2,405.33,325.31
+2026-01-17,Brand Awareness,Instagram,Paid Social,Email Newsletter,229,47,2,303.68,312.51
+2026-01-18,Product Launch,Google,CPC,Blog Article,568,173,14,280.69,1613.69
+2026-01-19,Lead Generation,Facebook,Paid Social,Email Newsletter,516,251,32,197.38,3507.67
+2026-01-20,Seasonal Promotion,Google,CPC,Blog Article,732,337,13,402.0,1199.59
+2026-01-21,Product Launch,Instagram,Paid Social,Blog Article,374,103,5,411.97,328.81
+2026-01-22,Lead Generation,Facebook,Paid Social,Social Post,681,446,23,337.65,3243.34
+2026-01-23,Lead Generation,Email,Email,Landing Page,444,297,33,58.44,2133.04
+2026-01-24,Brand Awareness,Email,Email,Landing Page,98,69,4,401.09,368.89
+2026-01-25,Product Launch,Facebook,Paid Social,Email Newsletter,548,220,22,218.42,1397.61
+2026-01-26,Seasonal Promotion,Facebook,Paid Social,Product Video,403,101,4,162.67,693.84
+2026-01-27,Brand Awareness,Google,CPC,Blog Article,467,306,10,95.81,1106.92
+2026-01-28,Lead Generation,Facebook,Paid Social,Landing Page,292,60,7,298.85,747.94
+2026-01-29,Brand Awareness,Google,CPC,Product Video,191,113,15,443.29,2661.65
+2026-01-30,Product Launch,YouTube,Video,Landing Page,138,35,2,57.19,315.28
+2026-01-31,Product Launch,Instagram,Paid Social,Landing Page,507,161,7,269.14,991.16
+2026-02-01,Brand Awareness,Facebook,Paid Social,Social Post,384,153,16,104.96,2744.37
+2026-02-02,Brand Awareness,Google,CPC,Social Post,675,218,17,194.9,1703.9
+2026-02-03,Brand Awareness,Google,CPC,Social Post,662,423,44,123.06,3101.8
+2026-02-04,Brand Awareness,Google,CPC,Social Post,140,84,5,245.44,564.01
+2026-02-05,Lead Generation,Facebook,Paid Social,Product Video,188,47,5,429.64,293.59
+2026-02-06,Lead Generation,Instagram,Paid Social,Product Video,214,42,3,154.87,369.54
+2026-02-07,Product Launch,Facebook,Paid Social,Social Post,408,191,12,370.96,1710.41
+2026-02-08,Lead Generation,Facebook,Paid Social,Blog Article,759,277,4,360.59,501.17
+2026-02-09,Lead Generation,Email,Email,Email Newsletter,730,215,21,292.97,742.03
+2026-02-10,Product Launch,YouTube,Video,Product Video,800,342,6,290.04,551.85
+2026-02-11,Brand Awareness,YouTube,Video,Email Newsletter,341,195,13,275.87,1346.2
+2026-02-12,Seasonal Promotion,YouTube,Video,Product Video,535,292,19,210.59,3123.8
+2026-02-13,Brand Awareness,Email,Email,Product Video,893,417,31,174.36,4404.61
+2026-02-14,Lead Generation,Facebook,Paid Social,Landing Page,202,92,9,296.48,761.78
+2026-02-15,Seasonal Promotion,Facebook,Paid Social,Landing Page,440,109,3,300.15,393.37
+2026-02-16,Lead Generation,Google,CPC,Product Video,740,444,42,71.27,3145.68
+2026-02-17,Brand Awareness,Google,CPC,Product Video,312,170,14,250.8,1913.82
+2026-02-18,Seasonal Promotion,YouTube,Video,Email Newsletter,691,358,24,188.86,3225.29
+2026-02-19,Product Launch,Google,CPC,Landing Page,408,266,19,422.13,3017.73
+2026-02-20,Lead Generation,Facebook,Paid Social,Landing Page,657,343,13,412.01,2196.5
+2026-02-21,Product Launch,Email,Email,Social Post,882,514,52,213.56,3631.31
+2026-02-22,Seasonal Promotion,Instagram,Paid Social,Product Video,330,164,7,369.98,1118.48
+2026-02-23,Product Launch,Google,CPC,Product Video,86,31,4,75.17,589.11
+2026-02-24,Brand Awareness,Google,CPC,Product Video,449,128,3,284.56,510.81
+2026-02-25,Lead Generation,YouTube,Video,Email Newsletter,137,35,2,399.91,262.4
+2026-02-26,Seasonal Promotion,Google,CPC,Social Post,552,226,15,313.48,1944.59
+2026-02-27,Brand Awareness,YouTube,Video,Blog Article,899,413,12,439.85,973.89
+2026-02-28,Brand Awareness,Facebook,Paid Social,Landing Page,252,137,9,376.97,1386.71
+2026-03-01,Brand Awareness,Facebook,Paid Social,Product Video,343,200,18,403.47,1005.6
+2026-03-02,Lead Generation,Email,Email,Blog Article,347,162,1,15.23,98.27
+2026-03-03,Brand Awareness,Email,Email,Blog Article,108,57,3,78.89,479.45
+2026-03-04,Seasonal Promotion,Email,Email,Landing Page,452,104,7,126.99,1008.61
+2026-03-05,Lead Generation,Facebook,Paid Social,Landing Page,695,299,12,105.65,1727.59
+2026-03-06,Lead Generation,Google,CPC,Blog Article,356,98,8,445.82,439.17
+2026-03-07,Brand Awareness,Instagram,Paid Social,Blog Article,447,175,25,394.69,1572.09
+2026-03-08,Product Launch,Google,CPC,Email Newsletter,856,494,38,36.51,4644.59
+2026-03-09,Product Launch,Facebook,Paid Social,Email Newsletter,293,119,13,259.13,1181.42
+2026-03-10,Brand Awareness,Google,CPC,Landing Page,213,103,4,15.46,263.12
+2026-03-11,Product Launch,YouTube,Video,Email Newsletter,609,166,16,222.1,2730.46
+2026-03-12,Product Launch,Google,CPC,Product Video,468,134,8,58.13,520.1
+2026-03-13,Seasonal Promotion,Facebook,Paid Social,Landing Page,224,57,4,171.93,172.06
+2026-03-14,Product Launch,Facebook,Paid Social,Product Video,842,245,31,58.43,1567.78
+2026-03-15,Seasonal Promotion,Google,CPC,Landing Page,588,145,16,371.62,1780.46
+2026-03-16,Product Launch,YouTube,Video,Blog Article,252,89,10,365.69,596.99
+2026-03-17,Product Launch,YouTube,Video,Product Video,488,218,22,187.92,2635.36
+2026-03-18,Seasonal Promotion,Google,CPC,Product Video,257,61,6,171.02,565.54
+2026-03-19,Brand Awareness,Facebook,Paid Social,Social Post,599,408,48,211.21,5632.82
+2026-03-20,Product Launch,Facebook,Paid Social,Email Newsletter,367,130,5,56.17,295.4
+2026-03-21,Seasonal Promotion,Email,Email,Social Post,399,118,10,126.98,1548.85
+2026-03-22,Brand Awareness,YouTube,Video,Landing Page,165,34,3,416.9,356.86
+2026-03-23,Seasonal Promotion,Google,CPC,Email Newsletter,111,61,1,338.41,158.56
+2026-03-24,Brand Awareness,Facebook,Paid Social,Landing Page,450,272,17,177.28,1987.92
+2026-03-25,Brand Awareness,Google,CPC,Email Newsletter,211,126,8,434.96,1397.75
+2026-03-26,Lead Generation,Email,Email,Blog Article,843,551,21,367.77,2201.97
+2026-03-27,Seasonal Promotion,Instagram,Paid Social,Email Newsletter,885,449,23,196.66,1199.86
+2026-03-28,Brand Awareness,Email,Email,Social Post,136,47,1,241.4,102.23
+2026-03-29,Product Launch,Instagram,Paid Social,Landing Page,213,115,6,32.44,611.7
+2026-03-30,Lead Generation,Instagram,Paid Social,Product Video,446,126,3,427.08,281.17
+2026-03-31,Brand Awareness,Email,Email,Landing Page,879,197,19,290.89,1846.97
+2026-01-01,Product Launch,Facebook,Paid Social,Blog Article,247,177,12,322.02,945.07
+2026-01-02,Seasonal Promotion,YouTube,Video,Product Video,116,80,5,41.02,780.16
+2026-01-03,Seasonal Promotion,Google,CPC,Landing Page,136,66,3,42.46,526.41
+2026-01-04,Lead Generation,Facebook,Paid Social,Email Newsletter,235,79,5,392.28,688.19
+2026-01-05,Brand Awareness,Email,Email,Social Post,587,405,14,252.37,1593.3
+2026-01-06,Lead Generation,YouTube,Video,Product Video,876,491,29,183.06,2535.52
+2026-01-07,Brand Awareness,Facebook,Paid Social,Blog Article,673,405,30,281.32,1203.02
+2026-01-08,Brand Awareness,Google,CPC,Social Post,248,175,6,422.24,1060.16
+2026-01-09,Seasonal Promotion,Google,CPC,Blog Article,371,79,3,411.92,338.69
+2026-01-10,Brand Awareness,Instagram,Paid Social,Email Newsletter,245,150,15,427.75,1281.68
+2026-01-11,Product Launch,Google,CPC,Product Video,413,285,17,250.11,1045.62
+2026-01-12,Product Launch,Facebook,Paid Social,Blog Article,615,334,16,329.03,951.79
+2026-01-13,Lead Generation,YouTube,Video,Blog Article,754,338,22,204.95,3943.46
+2026-01-14,Brand Awareness,Facebook,Paid Social,Landing Page,471,192,4,114.17,509.81
+2026-01-15,Seasonal Promotion,Google,CPC,Social Post,94,62,1,372.66,128.99
+2026-01-16,Product Launch,Email,Email,Social Post,431,226,23,166.24,3014.54
+2026-01-17,Lead Generation,Instagram,Paid Social,Social Post,658,269,25,335.41,2541.45
+2026-01-18,Product Launch,Google,CPC,Landing Page,691,173,6,340.06,988.38
+2026-01-19,Seasonal Promotion,Google,CPC,Blog Article,161,42,1,245.29,163.01
+2026-01-20,Lead Generation,Email,Email,Blog Article,660,181,9,79.13,671.83
+2026-01-21,Product Launch,Facebook,Paid Social,Blog Article,659,370,8,355.26,1147.67
+2026-01-22,Seasonal Promotion,Email,Email,Product Video,447,279,9,91.71,925.07
+2026-01-23,Seasonal Promotion,Facebook,Paid Social,Product Video,826,289,8,205.89,631.44
+2026-01-24,Lead Generation,Facebook,Paid Social,Social Post,273,162,17,294.7,2732.58
+2026-01-25,Product Launch,YouTube,Video,Email Newsletter,441,296,26,50.3,969.59
+2026-01-26,Lead Generation,Facebook,Paid Social,Landing Page,485,194,14,378.93,710.57
+2026-01-27,Brand Awareness,Google,CPC,Email Newsletter,136,98,13,151.74,1212.13
+2026-01-28,Lead Generation,Google,CPC,Social Post,577,396,19,143.89,1132.8
+2026-01-29,Seasonal Promotion,Google,CPC,Blog Article,596,237,24,98.49,1450.61
+2026-01-30,Lead Generation,Email,Email,Social Post,297,200,7,369.3,483.79
+2026-01-31,Product Launch,Google,CPC,Social Post,540,223,10,352.47,1469.18
+2026-02-01,Product Launch,Facebook,Paid Social,Email Newsletter,764,225,4,447.42,162.41
+2026-02-02,Lead Generation,Google,CPC,Landing Page,677,154,10,176.62,623.81
+2026-02-03,Lead Generation,Google,CPC,Landing Page,416,183,19,315.32,3373.13
+2026-02-04,Seasonal Promotion,Facebook,Paid Social,Landing Page,279,87,9,57.54,926.04
+2026-02-05,Lead Generation,Google,CPC,Blog Article,232,100,6,409.81,908.37
+2026-02-06,Seasonal Promotion,Google,CPC,Product Video,177,45,4,112.74,631.07
+2026-02-07,Product Launch,Facebook,Paid Social,Product Video,108,29,3,106.76,504.07
+2026-02-08,Brand Awareness,Email,Email,Social Post,139,29,2,284.23,290.39
+2026-02-09,Brand Awareness,Google,CPC,Blog Article,720,494,47,118.68,5072.09
+2026-02-10,Seasonal Promotion,Facebook,Paid Social,Landing Page,783,474,46,309.92,5099.01
+2026-02-11,Product Launch,Google,CPC,Product Video,732,511,52,168.14,6632.21
+2026-02-12,Brand Awareness,Facebook,Paid Social,Social Post,262,106,9,357.69,814.53
+2026-02-13,Brand Awareness,YouTube,Video,Landing Page,804,276,22,278.77,2870.55
+2026-02-14,Lead Generation,Email,Email,Blog Article,453,256,17,39.02,1453.5
+2026-02-15,Brand Awareness,Email,Email,Email Newsletter,105,41,1,341.12,72.35
+2026-02-16,Brand Awareness,Email,Email,Email Newsletter,682,202,16,121.88,1095.33
+2026-02-17,Lead Generation,Google,CPC,Product Video,865,487,42,222.12,4207.65
+2026-02-18,Product Launch,Instagram,Paid Social,Product Video,94,58,3,76.35,527.97
+2026-02-19,Lead Generation,YouTube,Video,Email Newsletter,835,300,7,54.15,366.91
+2026-02-20,Brand Awareness,Google,CPC,Social Post,151,38,4,351.87,505.93
+2026-02-21,Brand Awareness,YouTube,Video,Product Video,603,279,22,165.54,2261.81
+2026-02-22,Product Launch,Google,CPC,Email Newsletter,720,189,10,158.64,1344.77
+2026-02-23,Product Launch,Email,Email,Social Post,143,85,2,314.67,333.84
+2026-02-24,Lead Generation,Facebook,Paid Social,Landing Page,283,136,11,286.24,600.45
+2026-02-25,Product Launch,Instagram,Paid Social,Email Newsletter,633,347,7,192.93,333.01
+2026-02-26,Product Launch,Google,CPC,Landing Page,762,235,22,345.78,2277.45
+2026-02-27,Seasonal Promotion,Facebook,Paid Social,Blog Article,588,400,25,276.87,3548.49
+2026-02-28,Product Launch,Google,CPC,Landing Page,628,426,26,433.56,2608.67
+2026-03-01,Product Launch,Google,CPC,Landing Page,257,59,1,349.62,141.35
+2026-03-02,Brand Awareness,Google,CPC,Landing Page,879,605,20,156.91,2560.53
+2026-03-03,Brand Awareness,Facebook,Paid Social,Product Video,702,214,21,343.9,3322.43
+2026-03-04,Lead Generation,YouTube,Video,Product Video,674,212,9,447.18,1607.31
+2026-03-05,Product Launch,Instagram,Paid Social,Product Video,604,389,40,377.28,3158.57
+2026-03-06,Brand Awareness,Facebook,Paid Social,Social Post,448,300,24,154.57,2744.54
+2026-03-07,Lead Generation,Instagram,Paid Social,Blog Article,494,259,16,160.09,1327.17
+2026-03-08,Product Launch,Google,CPC,Blog Article,516,217,10,255.98,380.68
+2026-03-09,Lead Generation,Facebook,Paid Social,Blog Article,225,120,2,38.9,238.7
+2026-03-10,Brand Awareness,Google,CPC,Social Post,164,83,4,46.23,605.6
+2026-03-11,Brand Awareness,YouTube,Video,Blog Article,89,25,3,80.27,193.21
+2026-03-12,Brand Awareness,Instagram,Paid Social,Email Newsletter,241,167,9,222.6,784.36
+2026-03-13,Seasonal Promotion,Google,CPC,Email Newsletter,117,43,0,206.04,0.0
+2026-03-14,Seasonal Promotion,Instagram,Paid Social,Email Newsletter,508,287,7,277.48,494.25
+2026-03-15,Lead Generation,Google,CPC,Social Post,263,112,4,373.62,676.9
+2026-03-16,Seasonal Promotion,Google,CPC,Social Post,516,351,31,437.04,5157.03
+2026-03-17,Brand Awareness,YouTube,Video,Blog Article,531,118,12,282.41,1146.02
+2026-03-18,Seasonal Promotion,Instagram,Paid Social,Blog Article,623,137,15,220.52,1633.88
+2026-03-19,Seasonal Promotion,Facebook,Paid Social,Social Post,874,503,21,110.52,2147.64
+2026-03-20,Seasonal Promotion,YouTube,Video,Email Newsletter,160,103,8,120.14,997.65
+2026-03-21,Brand Awareness,YouTube,Video,Blog Article,291,161,13,53.45,1725.86
+2026-03-22,Product Launch,Facebook,Paid Social,Blog Article,420,247,9,382.88,993.69
+2026-03-23,Product Launch,Email,Email,Blog Article,446,310,18,400.02,1906.98
+2026-03-24,Product Launch,Google,CPC,Blog Article,233,48,1,206.87,95.08
+2026-03-25,Seasonal Promotion,Instagram,Paid Social,Product Video,309,61,4,298.33,203.03
+2026-03-26,Product Launch,Google,CPC,Product Video,355,139,12,245.74,1452.72
+2026-03-27,Product Launch,Google,CPC,Email Newsletter,502,184,6,355.53,1029.89
+2026-03-28,Lead Generation,Google,CPC,Email Newsletter,282,94,9,419.19,1595.21
+2026-03-29,Lead Generation,Google,CPC,Product Video,444,211,5,444.63,186.77
+2026-03-30,Brand Awareness,Facebook,Paid Social,Social Post,500,220,23,71.95,977.49
+2026-03-31,Product Launch,YouTube,Video,Social Post,297,134,3,419.6,323.55
+2026-01-01,Lead Generation,YouTube,Video,Product Video,802,517,27,387.13,2471.42
+2026-01-02,Seasonal Promotion,Instagram,Paid Social,Social Post,880,247,5,185.45,320.13
+2026-01-03,Product Launch,Instagram,Paid Social,Blog Article,495,160,7,326.79,718.51
+2026-01-04,Seasonal Promotion,Facebook,Paid Social,Blog Article,779,381,18,164.05,731.74
+2026-01-05,Seasonal Promotion,Facebook,Paid Social,Blog Article,861,502,17,422.55,2090.1
+2026-01-06,Brand Awareness,Instagram,Paid Social,Landing Page,665,476,18,240.84,2021.78
+2026-01-07,Product Launch,Google,CPC,Email Newsletter,365,249,5,62.09,349.18
+2026-01-08,Brand Awareness,Google,CPC,Social Post,106,35,1,182.55,84.16
+2026-01-09,Product Launch,Facebook,Paid Social,Blog Article,575,166,24,418.91,2594.68
+2026-01-10,Brand Awareness,Instagram,Paid Social,Social Post,337,202,22,404.54,2155.57
+2026-01-11,Seasonal Promotion,Email,Email,Social Post,706,481,21,349.99,1019.01
+2026-01-12,Product Launch,Instagram,Paid Social,Blog Article,108,64,6,387.73,295.16
+2026-01-13,Lead Generation,Google,CPC,Landing Page,778,328,12,199.92,1950.18
+2026-01-14,Brand Awareness,Google,CPC,Social Post,812,333,15,196.72,1084.78
+2026-01-15,Brand Awareness,Facebook,Paid Social,Blog Article,708,344,23,126.67,4039.19
+2026-01-16,Product Launch,Email,Email,Landing Page,873,552,16,88.94,2458.29
+2026-01-17,Product Launch,Instagram,Paid Social,Product Video,216,52,5,40.6,608.45
+2026-01-18,Lead Generation,Email,Email,Blog Article,135,62,3,66.62,512.62
+2026-01-19,Product Launch,YouTube,Video,Blog Article,293,146,12,82.99,601.22
+2026-01-20,Product Launch,YouTube,Video,Email Newsletter,453,295,24,53.18,1236.79
+2026-01-21,Seasonal Promotion,YouTube,Video,Social Post,362,135,7,97.67,1156.85
+2026-01-22,Product Launch,Google,CPC,Landing Page,658,142,3,162.47,390.12
+2026-01-23,Lead Generation,Google,CPC,Social Post,808,528,13,175.23,1467.57
+2026-01-24,Seasonal Promotion,Facebook,Paid Social,Social Post,129,49,1,100.68,72.97
+2026-01-25,Product Launch,Instagram,Paid Social,Product Video,280,131,10,270.57,1750.99
+2026-01-26,Product Launch,Instagram,Paid Social,Blog Article,826,503,10,318.77,1780.73
+2026-01-27,Brand Awareness,Facebook,Paid Social,Blog Article,443,110,9,329.69,1449.52
+2026-01-28,Seasonal Promotion,Instagram,Paid Social,Social Post,582,342,26,162.48,3563.24
+2026-01-29,Seasonal Promotion,Google,CPC,Blog Article,485,287,8,437.85,1101.49
+2026-01-30,Lead Generation,Instagram,Paid Social,Product Video,332,113,3,33.78,107.11
+2026-01-31,Lead Generation,Email,Email,Social Post,336,146,8,156.22,885.19
+2026-02-01,Lead Generation,Facebook,Paid Social,Product Video,570,379,39,93.61,3356.24
+2026-02-02,Product Launch,Facebook,Paid Social,Blog Article,162,73,3,44.14,280.42
+2026-02-03,Lead Generation,Google,CPC,Product Video,295,210,5,264.53,536.05
+2026-02-04,Brand Awareness,Instagram,Paid Social,Product Video,336,86,6,392.68,531.53
+2026-02-05,Lead Generation,Instagram,Paid Social,Email Newsletter,136,37,1,140.31,139.94
+2026-02-06,Lead Generation,Google,CPC,Social Post,660,150,0,386.33,0.0
+2026-02-07,Lead Generation,Instagram,Paid Social,Email Newsletter,429,262,16,445.25,908.3
+2026-02-08,Lead Generation,Email,Email,Blog Article,318,209,18,129.54,1722.48
+2026-02-09,Product Launch,Facebook,Paid Social,Product Video,507,218,8,124.12,703.45
+2026-02-10,Lead Generation,Google,CPC,Social Post,253,64,7,118.33,397.86
+2026-02-11,Seasonal Promotion,Google,CPC,Blog Article,118,70,3,340.41,136.26
+2026-02-12,Product Launch,Instagram,Paid Social,Email Newsletter,772,144,18,127.06,1124.57
+2026-02-13,Product Launch,Google,CPC,Product Video,535,269,27,403.26,4099.6
+2026-02-14,Seasonal Promotion,Google,CPC,Landing Page,691,247,28,438.95,2672.66
+2026-02-15,Product Launch,Instagram,Paid Social,Social Post,479,114,4,44.31,680.25
+2026-02-16,Brand Awareness,Google,CPC,Blog Article,695,161,18,44.85,2435.72
+2026-02-17,Lead Generation,Instagram,Paid Social,Product Video,701,440,36,224.4,4243.59
+2026-02-18,Product Launch,Google,CPC,Landing Page,777,385,33,294.07,4936.31
+2026-02-19,Seasonal Promotion,Instagram,Paid Social,Social Post,520,264,5,244.42,807.92
+2026-02-20,Product Launch,Instagram,Paid Social,Blog Article,406,122,13,273.15,1569.72
+2026-02-21,Seasonal Promotion,Facebook,Paid Social,Email Newsletter,445,288,24,175.18,1015.32
+2026-02-22,Product Launch,Google,CPC,Blog Article,211,146,7,61.0,588.38
+2026-02-23,Product Launch,Email,Email,Social Post,394,235,16,279.77,2785.1
+2026-02-24,Brand Awareness,Facebook,Paid Social,Blog Article,872,573,35,371.46,3755.4
+2026-02-25,Lead Generation,Google,CPC,Email Newsletter,640,444,47,424.05,8031.08
+2026-02-26,Lead Generation,Instagram,Paid Social,Email Newsletter,802,326,5,116.24,781.56
+2026-02-27,Product Launch,Google,CPC,Blog Article,265,126,2,260.04,176.75
+2026-02-28,Product Launch,Instagram,Paid Social,Social Post,436,294,35,289.61,4372.24
+2026-03-01,Brand Awareness,Instagram,Paid Social,Landing Page,646,122,14,354.94,1255.88
+2026-03-02,Lead Generation,Google,CPC,Landing Page,339,141,5,244.48,447.08
+2026-03-03,Seasonal Promotion,YouTube,Video,Landing Page,221,78,3,232.19,385.03
+2026-03-04,Product Launch,YouTube,Video,Product Video,530,103,4,28.48,498.25
+2026-03-05,Seasonal Promotion,Instagram,Paid Social,Blog Article,692,318,22,32.95,1088.85
+2026-03-06,Brand Awareness,Instagram,Paid Social,Social Post,389,187,20,252.16,2497.76
+2026-03-07,Brand Awareness,Instagram,Paid Social,Social Post,784,193,12,378.75,553.53
+2026-03-08,Product Launch,Google,CPC,Blog Article,573,207,6,190.03,877.87
+2026-03-09,Product Launch,YouTube,Video,Email Newsletter,615,152,10,53.6,939.94
+2026-03-10,Seasonal Promotion,YouTube,Video,Social Post,437,236,16,28.74,894.44
+2026-03-11,Product Launch,Instagram,Paid Social,Social Post,270,146,10,371.38,1064.61
+2026-03-12,Brand Awareness,Email,Email,Product Video,190,54,7,407.44,1135.64
+2026-03-13,Product Launch,YouTube,Video,Product Video,267,182,12,258.76,1016.13
+2026-03-14,Seasonal Promotion,Facebook,Paid Social,Product Video,894,401,36,101.3,5000.77
+2026-03-15,Brand Awareness,Email,Email,Social Post,551,356,20,332.29,3016.37
+2026-03-16,Brand Awareness,Instagram,Paid Social,Social Post,134,55,6,212.0,1016.45
+2026-03-17,Lead Generation,Facebook,Paid Social,Landing Page,543,129,7,187.5,645.0
+2026-03-18,Brand Awareness,Google,CPC,Landing Page,541,359,8,218.26,992.57
+2026-03-19,Lead Generation,Facebook,Paid Social,Product Video,406,177,12,220.38,1843.03
+2026-03-20,Brand Awareness,Email,Email,Product Video,616,395,12,139.11,1706.16
+2026-03-21,Lead Generation,Google,CPC,Email Newsletter,630,200,19,180.87,3077.66
+2026-03-22,Product Launch,YouTube,Video,Social Post,226,141,2,393.77,269.74
+2026-03-23,Brand Awareness,Instagram,Paid Social,Blog Article,398,246,20,403.23,1366.85
+2026-03-24,Seasonal Promotion,Google,CPC,Email Newsletter,736,231,6,389.35,406.97
+2026-03-25,Lead Generation,Facebook,Paid Social,Landing Page,892,166,11,366.24,951.67
+2026-03-26,Product Launch,Facebook,Paid Social,Blog Article,288,174,4,403.41,141.57
+2026-03-27,Seasonal Promotion,Facebook,Paid Social,Blog Article,535,193,7,93.96,782.57
+2026-03-28,Brand Awareness,Instagram,Paid Social,Landing Page,891,567,21,171.85,3118.51
+2026-03-29,Brand Awareness,Google,CPC,Email Newsletter,233,104,1,329.95,156.42
+2026-03-30,Seasonal Promotion,Google,CPC,Social Post,412,268,24,243.42,3111.7
+2026-03-31,Lead Generation,YouTube,Video,Email Newsletter,162,57,3,208.69,398.77
+2026-01-01,Lead Generation,Email,Email,Social Post,313,191,12,343.03,1037.22
+2026-01-02,Brand Awareness,Instagram,Paid Social,Landing Page,501,160,2,59.95,254.96
+2026-01-03,Product Launch,Facebook,Paid Social,Product Video,704,388,33,182.66,5154.6
+2026-01-04,Seasonal Promotion,Google,CPC,Landing Page,686,490,47,350.12,8447.93
+2026-01-05,Seasonal Promotion,Facebook,Paid Social,Blog Article,449,110,3,333.0,184.96
+2026-01-06,Seasonal Promotion,Google,CPC,Blog Article,116,76,2,27.31,232.02
+2026-01-07,Lead Generation,Facebook,Paid Social,Landing Page,288,195,9,38.51,1562.4
+2026-01-08,Product Launch,YouTube,Video,Social Post,686,296,13,335.31,873.38
+2026-01-09,Seasonal Promotion,Facebook,Paid Social,Landing Page,245,135,11,132.65,977.88
+2026-01-10,Lead Generation,Google,CPC,Blog Article,725,300,14,106.1,1683.28
+2026-01-11,Seasonal Promotion,Google,CPC,Blog Article,141,54,2,369.54,163.04
+2026-01-12,Lead Generation,Email,Email,Product Video,850,456,29,214.19,2757.67
+2026-01-13,Brand Awareness,Instagram,Paid Social,Product Video,509,206,5,257.27,849.77
+2026-01-14,Brand Awareness,Google,CPC,Email Newsletter,589,252,3,66.54,199.31
+2026-01-15,Brand Awareness,Google,CPC,Landing Page,350,63,0,254.11,0.0
+2026-01-16,Seasonal Promotion,Instagram,Paid Social,Product Video,261,50,3,70.18,168.75
+2026-01-17,Seasonal Promotion,YouTube,Video,Email Newsletter,609,434,17,103.75,2130.87
+2026-01-18,Seasonal Promotion,Facebook,Paid Social,Blog Article,394,269,16,179.92,2065.16
+2026-01-19,Seasonal Promotion,YouTube,Video,Blog Article,414,201,12,247.02,1591.91
+2026-01-20,Lead Generation,Facebook,Paid Social,Product Video,207,65,2,323.36,359.82
+2026-01-21,Lead Generation,Google,CPC,Blog Article,179,38,3,270.84,263.86
+2026-01-22,Seasonal Promotion,Instagram,Paid Social,Landing Page,567,166,15,305.07,1551.15
+2026-01-23,Seasonal Promotion,Facebook,Paid Social,Blog Article,829,154,14,369.47,832.35
+2026-01-24,Brand Awareness,Facebook,Paid Social,Email Newsletter,422,150,20,395.75,1145.38
+2026-01-25,Brand Awareness,Email,Email,Blog Article,464,213,7,20.14,496.67
+2026-01-26,Lead Generation,YouTube,Video,Blog Article,733,516,13,126.86,1478.45
+2026-01-27,Lead Generation,Facebook,Paid Social,Product Video,210,59,4,70.76,679.74
+2026-01-28,Seasonal Promotion,Facebook,Paid Social,Landing Page,752,401,30,43.86,2099.63
+2026-01-29,Lead Generation,Google,CPC,Landing Page,843,430,25,253.8,2915.91
+2026-01-30,Brand Awareness,Facebook,Paid Social,Social Post,617,181,14,375.71,1696.01
+2026-01-31,Product Launch,Google,CPC,Email Newsletter,137,82,3,49.58,431.61
+2026-02-01,Brand Awareness,Facebook,Paid Social,Product Video,809,479,39,427.44,1882.77
+2026-02-02,Product Launch,Facebook,Paid Social,Product Video,406,236,15,151.66,832.3
+2026-02-03,Product Launch,Google,CPC,Social Post,784,396,24,43.04,1723.54
+2026-02-04,Brand Awareness,Google,CPC,Social Post,185,95,0,291.46,0.0
+2026-02-05,Seasonal Promotion,YouTube,Video,Email Newsletter,707,298,36,215.53,4613.99
+2026-02-06,Lead Generation,YouTube,Video,Product Video,249,58,6,282.35,641.12
+2026-02-07,Lead Generation,Instagram,Paid Social,Blog Article,204,60,3,207.23,211.35
+2026-02-08,Product Launch,YouTube,Video,Product Video,138,55,2,210.08,74.71
+2026-02-09,Product Launch,YouTube,Video,Blog Article,748,427,55,280.77,6780.24
+2026-02-10,Brand Awareness,Google,CPC,Product Video,264,142,15,152.58,971.44
+2026-02-11,Brand Awareness,Facebook,Paid Social,Email Newsletter,528,357,44,434.59,4509.89
+2026-02-12,Product Launch,Google,CPC,Blog Article,343,109,7,100.01,1218.77
+2026-02-13,Product Launch,Email,Email,Product Video,605,330,17,96.21,2906.44
+2026-02-14,Seasonal Promotion,Facebook,Paid Social,Product Video,388,207,13,84.38,1724.22
+2026-02-15,Seasonal Promotion,Google,CPC,Social Post,303,81,3,212.57,187.83
+2026-02-16,Product Launch,Google,CPC,Landing Page,287,158,16,406.98,788.09
+2026-02-17,Brand Awareness,Google,CPC,Product Video,671,397,32,178.79,2527.49
+2026-02-18,Product Launch,Google,CPC,Social Post,137,86,8,324.6,1275.78
+2026-02-19,Brand Awareness,Google,CPC,Product Video,80,40,0,95.97,0.0
+2026-02-20,Lead Generation,Google,CPC,Blog Article,721,251,36,77.02,4991.9
+2026-02-21,Lead Generation,Instagram,Paid Social,Blog Article,646,150,2,277.8,356.11
+2026-02-22,Brand Awareness,Instagram,Paid Social,Email Newsletter,538,294,8,173.64,285.06
+2026-02-23,Lead Generation,Facebook,Paid Social,Email Newsletter,848,270,13,40.1,606.83
+2026-02-24,Brand Awareness,Email,Email,Social Post,198,66,0,255.74,0.0
+2026-02-25,Brand Awareness,Instagram,Paid Social,Email Newsletter,398,191,2,420.33,290.84
+2026-02-26,Lead Generation,YouTube,Video,Social Post,688,469,13,42.22,661.38
+2026-02-27,Seasonal Promotion,Google,CPC,Email Newsletter,368,206,19,78.7,2725.47
+2026-02-28,Seasonal Promotion,Facebook,Paid Social,Blog Article,750,269,14,345.57,1901.97
+2026-03-01,Product Launch,Google,CPC,Email Newsletter,742,405,15,225.33,1480.59
+2026-03-02,Brand Awareness,Google,CPC,Landing Page,380,102,6,138.92,519.03
+2026-03-03,Brand Awareness,Facebook,Paid Social,Email Newsletter,816,395,46,256.96,3914.73
+2026-03-04,Seasonal Promotion,Email,Email,Social Post,327,230,13,227.7,525.33
+2026-03-05,Product Launch,Email,Email,Blog Article,163,57,1,49.5,135.94
+2026-03-06,Brand Awareness,Google,CPC,Landing Page,768,233,10,428.92,553.26
+2026-03-07,Product Launch,YouTube,Video,Product Video,567,299,27,371.62,2837.78
+2026-03-08,Brand Awareness,Instagram,Paid Social,Product Video,862,465,7,55.99,438.59
+2026-03-09,Brand Awareness,Instagram,Paid Social,Blog Article,595,242,5,168.44,697.33
+2026-03-10,Seasonal Promotion,Instagram,Paid Social,Landing Page,275,193,17,223.46,660.27
+2026-03-11,Product Launch,YouTube,Video,Landing Page,341,109,14,35.6,615.63
+2026-03-12,Product Launch,Google,CPC,Landing Page,342,234,25,283.24,1933.12
+2026-03-13,Brand Awareness,Google,CPC,Blog Article,684,161,3,20.42,293.81
+2026-03-14,Brand Awareness,Instagram,Paid Social,Social Post,531,338,22,235.32,1481.49
+2026-03-15,Seasonal Promotion,YouTube,Video,Landing Page,305,59,2,167.84,222.15
+2026-03-16,Lead Generation,YouTube,Video,Product Video,820,298,23,60.03,2482.49
+2026-03-17,Seasonal Promotion,Instagram,Paid Social,Social Post,732,365,25,65.5,1015.37
+2026-03-18,Brand Awareness,Facebook,Paid Social,Landing Page,325,157,11,305.13,892.31
+2026-03-19,Product Launch,Facebook,Paid Social,Product Video,559,281,11,316.91,1417.62
+2026-03-20,Product Launch,Google,CPC,Landing Page,81,16,0,235.65,0.0
+2026-03-21,Lead Generation,Google,CPC,Email Newsletter,830,353,36,416.24,4166.67
+2026-03-22,Seasonal Promotion,Google,CPC,Email Newsletter,871,601,39,318.91,6873.59
+2026-03-23,Seasonal Promotion,Google,CPC,Product Video,687,468,7,316.0,902.68
+2026-03-24,Seasonal Promotion,Google,CPC,Social Post,441,295,34,239.42,2430.93
+2026-03-25,Seasonal Promotion,Facebook,Paid Social,Email Newsletter,162,87,2,38.66,156.86
+2026-03-26,Product Launch,Google,CPC,Email Newsletter,132,28,4,163.89,522.22
+2026-03-27,Lead Generation,Facebook,Paid Social,Product Video,206,96,4,417.07,616.54
+2026-03-28,Brand Awareness,Instagram,Paid Social,Landing Page,819,257,6,158.02,490.43
+2026-03-29,Lead Generation,Google,CPC,Landing Page,568,183,2,173.5,324.9
+2026-03-30,Brand Awareness,Facebook,Paid Social,Email Newsletter,653,233,24,258.27,843.45
+2026-03-31,Lead Generation,Google,CPC,Blog Article,892,537,63,358.46,2266.35
+2026-01-01,Seasonal Promotion,Facebook,Paid Social,Email Newsletter,155,80,2,435.54,197.37
+2026-01-02,Lead Generation,Facebook,Paid Social,Email Newsletter,532,213,14,374.62,2335.37
+2026-01-03,Product Launch,YouTube,Video,Landing Page,312,175,17,319.49,2443.08
+2026-01-04,Product Launch,Instagram,Paid Social,Product Video,691,202,13,16.08,2068.49
+2026-01-05,Product Launch,Instagram,Paid Social,Blog Article,548,311,26,386.58,2470.88
+2026-01-06,Lead Generation,Instagram,Paid Social,Product Video,80,42,4,231.0,609.76
+2026-01-07,Product Launch,Instagram,Paid Social,Product Video,505,284,30,347.94,3315.73
+2026-01-08,Lead Generation,Email,Email,Social Post,169,65,4,62.24,229.05
+2026-01-09,Lead Generation,Email,Email,Landing Page,477,90,3,321.73,450.97
+2026-01-10,Brand Awareness,Google,CPC,Email Newsletter,565,149,10,251.68,1634.54
+2026-01-11,Brand Awareness,Google,CPC,Product Video,615,270,24,385.6,3845.61
+2026-01-12,Product Launch,Instagram,Paid Social,Product Video,362,167,9,231.75,1523.22
+2026-01-13,Product Launch,Instagram,Paid Social,Landing Page,507,229,19,438.41,2902.58
+2026-01-14,Seasonal Promotion,Email,Email,Blog Article,475,300,16,76.1,1272.36
+2026-01-15,Product Launch,Facebook,Paid Social,Product Video,570,355,16,47.06,2336.51
+2026-01-16,Product Launch,Email,Email,Email Newsletter,409,233,28,184.84,2945.91
+2026-01-17,Product Launch,Email,Email,Product Video,445,159,10,34.31,1796.63
+2026-01-18,Lead Generation,Email,Email,Email Newsletter,803,557,36,233.03,2408.65
+2026-01-19,Lead Generation,YouTube,Video,Blog Article,490,153,3,300.38,247.47
+2026-01-20,Brand Awareness,Instagram,Paid Social,Blog Article,810,409,39,154.45,6818.02
+2026-01-21,Brand Awareness,Instagram,Paid Social,Product Video,677,427,36,434.84,4386.04
+2026-01-22,Product Launch,Facebook,Paid Social,Landing Page,562,120,9,364.98,1012.36
+2026-01-23,Seasonal Promotion,Google,CPC,Blog Article,173,48,2,167.27,182.91
+2026-01-24,Lead Generation,Google,CPC,Landing Page,784,267,8,103.37,648.48
+2026-01-25,Seasonal Promotion,Google,CPC,Blog Article,808,529,8,410.13,1312.42
+2026-01-26,Product Launch,Instagram,Paid Social,Product Video,277,113,2,180.3,236.99
+2026-01-27,Lead Generation,Facebook,Paid Social,Email Newsletter,686,252,28,155.08,3300.35
+2026-01-28,Product Launch,Google,CPC,Social Post,123,71,2,226.86,123.5
+2026-01-29,Seasonal Promotion,Google,CPC,Product Video,383,196,5,276.12,241.89
+2026-01-30,Lead Generation,Instagram,Paid Social,Product Video,696,284,7,25.78,681.48
+2026-01-31,Brand Awareness,YouTube,Video,Product Video,425,234,3,159.11,396.49
+2026-02-01,Seasonal Promotion,Facebook,Paid Social,Social Post,682,442,29,332.67,4386.58
+2026-02-02,Seasonal Promotion,YouTube,Video,Landing Page,215,98,9,371.58,1358.16
+2026-02-03,Seasonal Promotion,YouTube,Video,Email Newsletter,284,160,19,409.5,2245.06
+2026-02-04,Lead Generation,Instagram,Paid Social,Blog Article,678,215,21,206.93,1378.08
+2026-02-05,Lead Generation,Google,CPC,Blog Article,782,356,10,123.82,1620.77
+2026-02-06,Seasonal Promotion,Facebook,Paid Social,Product Video,783,357,24,217.1,2036.48
+2026-02-07,Brand Awareness,Google,CPC,Product Video,308,210,13,157.21,621.62
+2026-02-08,Lead Generation,Google,CPC,Blog Article,428,196,10,289.33,1712.81
+2026-02-09,Lead Generation,YouTube,Video,Landing Page,638,397,30,433.4,1419.64
+2026-02-10,Product Launch,Email,Email,Social Post,423,196,28,70.63,2396.96
+2026-02-11,Brand Awareness,Instagram,Paid Social,Blog Article,261,93,0,259.61,0.0
+2026-02-12,Product Launch,Instagram,Paid Social,Email Newsletter,608,199,2,150.89,121.68
+2026-02-13,Product Launch,Google,CPC,Blog Article,209,113,13,362.2,1525.22
+2026-02-14,Lead Generation,Google,CPC,Landing Page,261,108,5,136.72,672.23
+2026-02-15,Brand Awareness,Email,Email,Email Newsletter,710,368,16,329.48,1824.36
+2026-02-16,Brand Awareness,Google,CPC,Product Video,738,382,24,194.98,2476.23
+2026-02-17,Lead Generation,Facebook,Paid Social,Blog Article,440,242,6,138.1,803.83
+2026-02-18,Seasonal Promotion,Instagram,Paid Social,Email Newsletter,137,96,7,321.87,484.81
+2026-02-19,Seasonal Promotion,Facebook,Paid Social,Landing Page,427,141,6,277.68,401.3
+2026-02-20,Brand Awareness,Email,Email,Landing Page,631,141,3,309.02,254.51
+2026-02-21,Seasonal Promotion,YouTube,Video,Landing Page,345,167,7,218.16,621.19
+2026-02-22,Brand Awareness,Google,CPC,Blog Article,749,539,15,429.52,568.46
+2026-02-23,Brand Awareness,Facebook,Paid Social,Product Video,668,450,29,384.49,4921.15
+2026-02-24,Seasonal Promotion,Google,CPC,Blog Article,771,354,30,284.74,2403.13
+2026-02-25,Seasonal Promotion,Facebook,Paid Social,Social Post,189,54,3,321.62,335.7
+2026-02-26,Seasonal Promotion,Facebook,Paid Social,Email Newsletter,159,104,9,237.42,934.26
+2026-02-27,Lead Generation,Email,Email,Product Video,396,156,7,252.01,915.37
+2026-02-28,Product Launch,Facebook,Paid Social,Product Video,789,289,25,258.63,2820.23
+2026-03-01,Lead Generation,Email,Email,Blog Article,193,130,9,236.92,362.01
+2026-03-02,Brand Awareness,Facebook,Paid Social,Product Video,447,237,10,46.77,619.2
+2026-03-03,Product Launch,Google,CPC,Product Video,578,160,13,54.64,2105.78
+2026-03-04,Brand Awareness,Facebook,Paid Social,Landing Page,354,244,14,273.1,2497.83
+2026-03-05,Lead Generation,YouTube,Video,Email Newsletter,166,65,1,317.24,74.71
+2026-03-06,Product Launch,Facebook,Paid Social,Blog Article,427,113,4,429.92,224.09
+2026-03-07,Product Launch,Instagram,Paid Social,Email Newsletter,241,53,0,75.64,0.0
+2026-03-08,Product Launch,Instagram,Paid Social,Blog Article,568,281,9,46.25,602.27
+2026-03-09,Product Launch,Facebook,Paid Social,Blog Article,892,640,79,155.75,5488.02
+2026-03-10,Seasonal Promotion,Google,CPC,Blog Article,774,281,11,170.35,1743.73
+2026-03-11,Product Launch,Google,CPC,Product Video,521,146,6,85.29,742.63
+2026-03-12,Lead Generation,Google,CPC,Blog Article,235,48,3,124.01,301.96
+2026-03-13,Lead Generation,Google,CPC,Product Video,671,201,5,407.53,752.44
+2026-03-14,Product Launch,YouTube,Video,Email Newsletter,652,286,29,169.45,3707.78
+2026-03-15,Seasonal Promotion,Instagram,Paid Social,Social Post,181,71,5,179.8,770.63
+2026-03-16,Seasonal Promotion,Facebook,Paid Social,Email Newsletter,650,442,23,120.05,1689.03
+2026-03-17,Brand Awareness,Facebook,Paid Social,Blog Article,668,463,27,142.47,4677.64
+2026-03-18,Product Launch,Facebook,Paid Social,Social Post,478,268,9,66.67,1344.83
+2026-03-19,Lead Generation,Facebook,Paid Social,Email Newsletter,650,436,13,296.5,1246.06
+2026-03-20,Brand Awareness,Google,CPC,Blog Article,747,396,22,211.05,1948.61
+2026-03-21,Product Launch,Google,CPC,Product Video,678,235,21,249.59,2613.83
+2026-03-22,Seasonal Promotion,Google,CPC,Blog Article,471,279,22,110.38,1801.03
+2026-03-23,Brand Awareness,Instagram,Paid Social,Blog Article,589,324,33,258.48,2618.43
+2026-03-24,Seasonal Promotion,YouTube,Video,Blog Article,868,497,44,375.07,6457.77
+2026-03-25,Seasonal Promotion,Facebook,Paid Social,Product Video,709,230,21,153.32,2207.41
+2026-03-26,Seasonal Promotion,YouTube,Video,Email Newsletter,568,220,19,240.67,1985.4
+2026-03-27,Lead Generation,Email,Email,Landing Page,825,474,31,233.82,4932.59
+2026-03-28,Brand Awareness,Instagram,Paid Social,Email Newsletter,600,279,4,221.37,288.02
+2026-03-29,Product Launch,Google,CPC,Blog Article,646,268,12,248.96,1182.17
+2026-03-30,Seasonal Promotion,Facebook,Paid Social,Landing Page,123,82,1,105.21,110.95
+2026-03-31,Brand Awareness,Facebook,Paid Social,Landing Page,785,309,20,23.44,1872.05
+2026-01-01,Seasonal Promotion,Instagram,Paid Social,Landing Page,805,452,48,256.67,5937.85
+2026-01-02,Lead Generation,YouTube,Video,Social Post,616,410,31,225.68,5215.0
+2026-01-03,Seasonal Promotion,Email,Email,Blog Article,830,181,7,329.8,805.64
+2026-01-04,Brand Awareness,Email,Email,Social Post,309,142,6,91.13,299.06
+2026-01-05,Brand Awareness,Google,CPC,Social Post,774,396,40,41.81,4003.08
+2026-01-06,Brand Awareness,Google,CPC,Email Newsletter,653,243,10,261.88,619.01
+2026-01-07,Product Launch,Instagram,Paid Social,Blog Article,237,130,1,160.49,57.16
+2026-01-08,Lead Generation,Google,CPC,Landing Page,795,402,13,126.26,2295.14
+2026-01-09,Product Launch,Google,CPC,Email Newsletter,405,88,2,392.65,225.73
+2026-01-10,Lead Generation,Instagram,Paid Social,Email Newsletter,722,453,27,327.33,1975.99
+2026-01-11,Product Launch,Email,Email,Blog Article,880,539,20,96.24,2239.19
+2026-01-12,Brand Awareness,Email,Email,Email Newsletter,137,27,4,136.37,696.32
+2026-01-13,Product Launch,YouTube,Video,Product Video,498,274,17,369.74,2549.94
+2026-01-14,Lead Generation,Email,Email,Landing Page,898,394,33,387.68,2538.36
+2026-01-15,Lead Generation,Instagram,Paid Social,Blog Article,881,451,17,82.98,2837.64
+2026-01-16,Product Launch,Google,CPC,Landing Page,895,453,6,47.59,723.21
+2026-01-17,Product Launch,Email,Email,Landing Page,249,124,9,220.23,1246.59
+2026-01-18,Product Launch,YouTube,Video,Product Video,367,68,2,164.75,342.59
+2026-01-19,Brand Awareness,Instagram,Paid Social,Landing Page,801,256,12,284.56,2046.48
+2026-01-20,Lead Generation,Email,Email,Blog Article,779,307,29,284.07,1262.74
+2026-01-21,Lead Generation,Google,CPC,Landing Page,344,200,25,59.27,4281.49
+2026-01-22,Brand Awareness,Google,CPC,Social Post,468,297,2,25.85,218.27
+2026-01-23,Lead Generation,Email,Email,Blog Article,94,46,2,428.09,292.15
+2026-01-24,Brand Awareness,Email,Email,Email Newsletter,506,319,6,300.34,255.2
+2026-01-25,Brand Awareness,YouTube,Video,Email Newsletter,784,274,19,120.61,2157.79
+2026-01-26,Lead Generation,Instagram,Paid Social,Social Post,882,513,13,271.12,731.38
+2026-01-27,Brand Awareness,Facebook,Paid Social,Product Video,801,366,12,88.82,1679.06
+2026-01-28,Brand Awareness,Google,CPC,Email Newsletter,814,158,9,112.91,930.44
+2026-01-29,Seasonal Promotion,Email,Email,Social Post,491,129,11,102.44,1597.67
+2026-01-30,Product Launch,Facebook,Paid Social,Product Video,615,230,10,344.08,577.67
+2026-01-31,Seasonal Promotion,Email,Email,Email Newsletter,718,137,5,274.06,841.44
+2026-02-01,Seasonal Promotion,Facebook,Paid Social,Product Video,797,214,6,337.98,341.07
+2026-02-02,Lead Generation,Google,CPC,Email Newsletter,863,162,2,147.66,122.29
+2026-02-03,Seasonal Promotion,Instagram,Paid Social,Product Video,267,133,5,75.08,346.72
+2026-02-04,Lead Generation,Google,CPC,Product Video,739,465,24,261.8,3724.01
+2026-02-05,Lead Generation,Google,CPC,Product Video,323,111,1,396.89,167.24
+2026-02-06,Lead Generation,Google,CPC,Landing Page,641,285,11,381.38,1937.99
+2026-02-07,Product Launch,Instagram,Paid Social,Social Post,621,289,10,269.07,415.17
+2026-02-08,Seasonal Promotion,Email,Email,Landing Page,615,219,19,80.82,1121.04
+2026-02-09,Product Launch,Instagram,Paid Social,Social Post,893,274,25,296.84,1021.81
+2026-02-10,Brand Awareness,Facebook,Paid Social,Email Newsletter,382,118,17,214.75,2162.54
+2026-02-11,Seasonal Promotion,Email,Email,Email Newsletter,278,180,9,63.76,691.34
+2026-02-12,Lead Generation,Instagram,Paid Social,Landing Page,791,568,12,170.56,1253.32
+2026-02-13,Lead Generation,Facebook,Paid Social,Product Video,782,466,7,283.86,712.3
+2026-02-14,Product Launch,Google,CPC,Product Video,731,206,16,271.21,1756.49
+2026-02-15,Product Launch,Email,Email,Social Post,180,44,2,144.87,291.32
+2026-02-16,Seasonal Promotion,Google,CPC,Blog Article,525,314,31,350.22,2510.46
+2026-02-17,Product Launch,Instagram,Paid Social,Social Post,474,214,6,391.57,333.05
+2026-02-18,Lead Generation,Facebook,Paid Social,Blog Article,233,166,9,134.57,1593.92
+2026-02-19,Brand Awareness,Google,CPC,Blog Article,675,225,6,15.71,797.9
+2026-02-20,Brand Awareness,Google,CPC,Email Newsletter,786,449,9,445.71,631.63
+2026-02-21,Lead Generation,Google,CPC,Social Post,747,199,18,31.16,2075.32
+2026-02-22,Seasonal Promotion,Instagram,Paid Social,Product Video,150,40,3,97.93,462.3
+2026-02-23,Lead Generation,Google,CPC,Social Post,481,106,11,384.69,1950.11
+2026-02-24,Seasonal Promotion,Instagram,Paid Social,Email Newsletter,138,93,10,117.42,1070.27
+2026-02-25,Seasonal Promotion,Email,Email,Blog Article,246,72,7,94.09,581.44
+2026-02-26,Product Launch,Facebook,Paid Social,Email Newsletter,357,254,22,155.0,3504.34
+2026-02-27,Lead Generation,Google,CPC,Email Newsletter,167,118,10,308.7,1027.18
+2026-02-28,Seasonal Promotion,Facebook,Paid Social,Product Video,557,265,15,108.68,2566.48
+2026-03-01,Brand Awareness,Instagram,Paid Social,Social Post,817,195,18,158.95,1139.32
+2026-03-02,Product Launch,Google,CPC,Product Video,204,73,3,38.07,253.06
+2026-03-03,Product Launch,Instagram,Paid Social,Blog Article,224,67,0,221.09,0.0
+2026-03-04,Seasonal Promotion,Google,CPC,Social Post,647,192,8,382.32,1211.07
+2026-03-05,Lead Generation,Google,CPC,Email Newsletter,182,74,10,61.7,1182.73
+2026-03-06,Product Launch,Google,CPC,Email Newsletter,753,320,8,192.7,1220.64
+2026-03-07,Lead Generation,Facebook,Paid Social,Product Video,797,261,6,30.19,454.68
+2026-03-08,Seasonal Promotion,Instagram,Paid Social,Blog Article,111,28,2,425.69,83.5
+2026-03-09,Brand Awareness,Email,Email,Product Video,684,491,21,212.09,3343.27
+2026-03-10,Brand Awareness,Email,Email,Landing Page,678,388,29,243.34,4276.93
+2026-03-11,Brand Awareness,YouTube,Video,Social Post,444,162,5,144.17,237.67
+2026-03-12,Product Launch,Facebook,Paid Social,Blog Article,140,85,4,407.01,468.82
+2026-03-13,Product Launch,Google,CPC,Social Post,362,181,8,209.36,909.96
+2026-03-14,Lead Generation,Google,CPC,Email Newsletter,713,258,21,278.25,1983.54
+2026-03-15,Brand Awareness,Facebook,Paid Social,Landing Page,831,304,16,339.49,2141.78
+2026-03-16,Product Launch,Google,CPC,Blog Article,319,93,5,139.38,226.9
+2026-03-17,Seasonal Promotion,Google,CPC,Landing Page,443,227,17,100.55,1900.96
+2026-03-18,Brand Awareness,Facebook,Paid Social,Landing Page,748,355,30,43.37,5104.69
+2026-03-19,Lead Generation,Facebook,Paid Social,Social Post,493,334,20,133.53,2610.57
+2026-03-20,Seasonal Promotion,Instagram,Paid Social,Product Video,529,279,6,209.26,215.27
+2026-03-21,Seasonal Promotion,Google,CPC,Landing Page,433,97,5,149.25,898.3
+2026-03-22,Brand Awareness,YouTube,Video,Landing Page,406,263,14,74.52,1879.64
+2026-03-23,Lead Generation,Facebook,Paid Social,Social Post,93,31,2,93.93,124.38
+2026-03-24,Seasonal Promotion,Facebook,Paid Social,Social Post,537,223,3,216.24,459.43
+2026-03-25,Lead Generation,Email,Email,Blog Article,415,208,12,240.11,1604.88
+2026-03-26,Product Launch,Facebook,Paid Social,Social Post,620,117,4,250.15,460.38
+2026-03-27,Product Launch,Instagram,Paid Social,Landing Page,305,164,13,189.94,792.27
+2026-03-28,Lead Generation,Facebook,Paid Social,Email Newsletter,722,361,17,336.96,1413.9
+2026-03-29,Lead Generation,Email,Email,Social Post,140,26,0,397.33,0.0
+2026-03-30,Seasonal Promotion,Google,CPC,Landing Page,303,104,3,74.42,442.31
+2026-03-31,Product Launch,Google,CPC,Product Video,679,418,7,428.06,714.99
+2026-01-01,Seasonal Promotion,Instagram,Paid Social,Blog Article,532,241,21,352.21,2751.44
+2026-01-02,Product Launch,Google,CPC,Landing Page,320,99,6,203.54,422.75
+2026-01-03,Brand Awareness,Instagram,Paid Social,Landing Page,660,316,13,183.56,1140.14
+2026-01-04,Seasonal Promotion,Google,CPC,Social Post,569,288,18,382.77,914.63
+2026-01-05,Lead Generation,Instagram,Paid Social,Product Video,605,182,7,131.89,947.37
+2026-01-06,Lead Generation,Facebook,Paid Social,Blog Article,261,118,14,231.99,1075.64
+2026-01-07,Lead Generation,Google,CPC,Social Post,196,96,6,311.88,398.54
+2026-01-08,Seasonal Promotion,Google,CPC,Product Video,461,179,17,369.48,2440.86
+2026-01-09,Seasonal Promotion,Instagram,Paid Social,Social Post,163,64,1,397.7,103.79
+2026-01-10,Product Launch,Facebook,Paid Social,Social Post,257,114,8,344.61,1010.55
+2026-01-11,Product Launch,Email,Email,Product Video,476,125,8,289.78,497.92
+2026-01-12,Seasonal Promotion,Email,Email,Product Video,123,62,7,363.29,849.11
+2026-01-13,Lead Generation,Email,Email,Email Newsletter,618,187,13,441.58,884.38
+2026-01-14,Seasonal Promotion,Google,CPC,Landing Page,784,244,14,84.06,812.92
+2026-01-15,Seasonal Promotion,Facebook,Paid Social,Product Video,253,47,2,28.55,250.16
+2026-01-16,Brand Awareness,Instagram,Paid Social,Social Post,138,48,5,194.21,512.2
+2026-01-17,Lead Generation,Google,CPC,Social Post,327,220,6,84.87,477.26
+2026-01-18,Lead Generation,Facebook,Paid Social,Email Newsletter,599,169,12,17.99,1907.6
+2026-01-19,Product Launch,Instagram,Paid Social,Product Video,622,187,5,168.64,621.04
+2026-01-20,Seasonal Promotion,Google,CPC,Landing Page,623,370,6,206.22,883.4
+2026-01-21,Lead Generation,Instagram,Paid Social,Email Newsletter,747,229,12,330.91,762.72
+2026-01-22,Product Launch,Facebook,Paid Social,Social Post,495,219,15,414.97,2351.86
+2026-01-23,Product Launch,Email,Email,Email Newsletter,345,176,8,272.52,309.62
+2026-01-24,Seasonal Promotion,Google,CPC,Social Post,778,160,11,101.2,1813.69
+2026-01-25,Seasonal Promotion,Google,CPC,Social Post,860,267,6,188.11,423.83
+2026-01-26,Lead Generation,YouTube,Video,Landing Page,268,168,10,113.1,961.45
+2026-01-27,Lead Generation,Instagram,Paid Social,Blog Article,522,171,12,277.15,516.55
+2026-01-28,Lead Generation,Google,CPC,Email Newsletter,212,73,4,238.14,501.67
+2026-01-29,Product Launch,Facebook,Paid Social,Product Video,277,94,4,234.99,710.9
+2026-01-30,Seasonal Promotion,Google,CPC,Product Video,480,125,7,90.89,835.07
+2026-01-31,Product Launch,Facebook,Paid Social,Blog Article,782,315,27,422.75,2082.19
+2026-02-01,Lead Generation,Facebook,Paid Social,Blog Article,702,257,22,256.69,2969.12
+2026-02-02,Seasonal Promotion,Instagram,Paid Social,Social Post,878,425,10,282.27,1546.93
+2026-02-03,Lead Generation,Facebook,Paid Social,Social Post,215,72,7,89.71,866.33
+2026-02-04,Product Launch,Email,Email,Social Post,148,101,9,38.39,975.52
+2026-02-05,Brand Awareness,Instagram,Paid Social,Landing Page,331,137,10,33.21,987.25
+2026-02-06,Lead Generation,Google,CPC,Social Post,496,170,4,222.82,647.21
+2026-02-07,Lead Generation,Facebook,Paid Social,Landing Page,125,25,2,285.34,233.26
+2026-02-08,Seasonal Promotion,Facebook,Paid Social,Social Post,292,184,18,404.02,1352.46
+2026-02-09,Product Launch,Instagram,Paid Social,Blog Article,152,66,0,16.62,0.0
+2026-02-10,Product Launch,Instagram,Paid Social,Landing Page,144,103,7,195.57,903.58
+2026-02-11,Product Launch,Email,Email,Landing Page,380,222,5,326.65,628.62
+2026-02-12,Lead Generation,Email,Email,Blog Article,689,142,0,234.33,0.0
+2026-02-13,Brand Awareness,Instagram,Paid Social,Landing Page,395,72,2,391.78,76.57
+2026-02-14,Product Launch,Instagram,Paid Social,Social Post,337,171,10,308.59,1626.51
+2026-02-15,Seasonal Promotion,YouTube,Video,Email Newsletter,443,162,14,126.93,839.48
+2026-02-16,Product Launch,Google,CPC,Landing Page,383,73,3,46.74,136.83
+2026-02-17,Brand Awareness,Facebook,Paid Social,Social Post,280,196,19,210.2,1698.44
+2026-02-18,Product Launch,Google,CPC,Product Video,137,32,0,59.78,0.0
+2026-02-19,Brand Awareness,Facebook,Paid Social,Social Post,192,35,0,363.11,0.0
+2026-02-20,Product Launch,Facebook,Paid Social,Landing Page,703,365,8,205.36,935.2
+2026-02-21,Seasonal Promotion,Google,CPC,Social Post,320,110,4,299.08,435.45
+2026-02-22,Seasonal Promotion,Google,CPC,Blog Article,652,286,4,364.75,576.0
+2026-02-23,Lead Generation,Email,Email,Social Post,573,234,10,298.1,1198.35
+2026-02-24,Lead Generation,Google,CPC,Social Post,764,158,10,413.88,1061.08
+2026-02-25,Product Launch,YouTube,Video,Email Newsletter,797,499,49,266.14,6828.35
+2026-02-26,Seasonal Promotion,Google,CPC,Email Newsletter,704,242,25,101.88,1282.04
+2026-02-27,Lead Generation,Email,Email,Email Newsletter,534,185,12,210.04,1921.04
+2026-02-28,Lead Generation,Instagram,Paid Social,Email Newsletter,890,637,21,55.26,2421.99
+2026-03-01,Seasonal Promotion,Instagram,Paid Social,Email Newsletter,675,244,4,449.43,310.84
+2026-03-02,Lead Generation,Google,CPC,Product Video,391,123,7,165.09,647.0
+2026-03-03,Product Launch,Google,CPC,Blog Article,832,333,10,290.87,1602.55
+2026-03-04,Product Launch,Google,CPC,Blog Article,517,261,26,164.56,3797.22
+2026-03-05,Brand Awareness,Email,Email,Product Video,282,75,5,317.35,657.74
+2026-03-06,Brand Awareness,Email,Email,Product Video,797,162,16,144.68,721.05
+2026-03-07,Product Launch,Email,Email,Email Newsletter,693,374,18,342.62,2346.74
+2026-03-08,Lead Generation,Instagram,Paid Social,Social Post,322,162,8,371.3,1027.74
+2026-03-09,Lead Generation,Google,CPC,Social Post,196,131,19,201.12,2825.09
+2026-03-10,Brand Awareness,Email,Email,Product Video,568,408,8,297.84,1070.88
+2026-03-11,Brand Awareness,Google,CPC,Email Newsletter,671,199,15,318.07,2228.92
+2026-03-12,Product Launch,Google,CPC,Product Video,125,28,1,419.63,116.47
+2026-03-13,Lead Generation,Facebook,Paid Social,Social Post,882,380,20,150.8,1644.51
+2026-03-14,Brand Awareness,Instagram,Paid Social,Blog Article,503,145,5,255.45,703.78
+2026-03-15,Seasonal Promotion,Facebook,Paid Social,Blog Article,214,65,4,352.0,332.1
+2026-03-16,Seasonal Promotion,Google,CPC,Email Newsletter,325,64,4,168.73,363.18
+2026-03-17,Product Launch,Facebook,Paid Social,Email Newsletter,724,133,15,428.53,2302.82
+2026-03-18,Brand Awareness,YouTube,Video,Email Newsletter,100,42,3,333.28,144.95
+2026-03-19,Product Launch,Email,Email,Landing Page,247,170,3,368.17,461.14
+2026-03-20,Product Launch,Email,Email,Social Post,470,294,14,208.84,501.88
+2026-03-21,Product Launch,Instagram,Paid Social,Landing Page,692,190,20,92.54,2573.25
+2026-03-22,Brand Awareness,Google,CPC,Blog Article,605,145,5,39.01,762.08
+2026-03-23,Seasonal Promotion,Email,Email,Landing Page,195,90,3,42.37,515.85
+2026-03-24,Lead Generation,Google,CPC,Email Newsletter,126,37,2,449.51,77.52
+2026-03-25,Brand Awareness,Google,CPC,Product Video,367,139,19,398.03,1059.46
+2026-03-26,Seasonal Promotion,Facebook,Paid Social,Email Newsletter,490,264,8,389.29,570.59
+2026-03-27,Product Launch,YouTube,Video,Product Video,331,64,1,235.47,51.34
+2026-03-28,Product Launch,Instagram,Paid Social,Social Post,514,139,9,272.3,446.99
+2026-03-29,Product Launch,Instagram,Paid Social,Blog Article,463,165,9,91.58,566.53
+2026-03-30,Seasonal Promotion,Google,CPC,Landing Page,599,189,12,137.54,2012.53
+2026-03-31,Product Launch,Facebook,Paid Social,Blog Article,242,168,14,381.02,1543.19
+2026-01-01,Product Launch,Facebook,Paid Social,Social Post,388,132,8,15.46,1395.71
+2026-01-02,Lead Generation,Instagram,Paid Social,Blog Article,570,287,17,437.64,2127.41
+2026-01-03,Brand Awareness,Instagram,Paid Social,Landing Page,808,174,6,303.01,974.73
+2026-01-04,Product Launch,Facebook,Paid Social,Landing Page,352,191,9,173.27,447.07
+2026-01-05,Lead Generation,Google,CPC,Social Post,699,376,8,397.47,451.72
+2026-01-06,Brand Awareness,Google,CPC,Email Newsletter,491,317,10,442.27,1331.27
+2026-01-07,Seasonal Promotion,Email,Email,Email Newsletter,463,179,10,326.77,1728.35
+2026-01-08,Seasonal Promotion,Instagram,Paid Social,Blog Article,321,143,10,359.14,1197.69
+2026-01-09,Lead Generation,Google,CPC,Landing Page,278,187,11,221.62,1232.99
+2026-01-10,Seasonal Promotion,Google,CPC,Product Video,815,547,34,275.11,3305.72
+2026-01-11,Seasonal Promotion,Instagram,Paid Social,Blog Article,450,151,13,113.68,1285.25
+2026-01-12,Seasonal Promotion,Email,Email,Social Post,576,125,6,294.12,744.67
+2026-01-13,Lead Generation,Google,CPC,Email Newsletter,360,214,3,198.25,183.2
+2026-01-14,Seasonal Promotion,Facebook,Paid Social,Blog Article,138,33,2,324.46,83.95
+2026-01-15,Brand Awareness,Instagram,Paid Social,Product Video,182,110,6,113.98,714.95
+2026-01-16,Lead Generation,Google,CPC,Social Post,436,122,11,271.99,959.81
+2026-01-17,Lead Generation,Facebook,Paid Social,Product Video,659,403,13,197.06,484.02
+2026-01-18,Lead Generation,Instagram,Paid Social,Blog Article,186,55,3,402.97,390.87
+2026-01-19,Lead Generation,Email,Email,Email Newsletter,557,209,14,408.15,824.78
+2026-01-20,Lead Generation,Instagram,Paid Social,Product Video,698,265,24,90.39,2872.49
+2026-01-21,Lead Generation,Facebook,Paid Social,Blog Article,701,200,23,252.35,1157.06
+2026-01-22,Brand Awareness,Instagram,Paid Social,Landing Page,781,457,15,406.8,2382.64
+2026-01-23,Product Launch,Google,CPC,Social Post,116,25,2,195.33,332.12
+2026-01-24,Brand Awareness,Email,Email,Email Newsletter,127,65,6,442.61,806.86
+2026-01-25,Product Launch,Google,CPC,Blog Article,502,361,5,347.07,221.66
+2026-01-26,Lead Generation,Google,CPC,Email Newsletter,808,495,45,311.16,7419.26
+2026-01-27,Product Launch,Google,CPC,Social Post,824,446,47,293.55,7013.53
+2026-01-28,Seasonal Promotion,YouTube,Video,Product Video,637,138,8,436.36,1402.2
+2026-01-29,Lead Generation,Google,CPC,Product Video,319,187,5,77.15,532.58
+2026-01-30,Lead Generation,Google,CPC,Blog Article,123,27,4,420.34,412.59
+2026-01-31,Lead Generation,Facebook,Paid Social,Product Video,765,283,28,395.99,1965.77
+2026-02-01,Seasonal Promotion,Instagram,Paid Social,Product Video,263,53,4,329.91,190.82
+2026-02-02,Lead Generation,YouTube,Video,Social Post,230,149,7,397.46,1071.89
+2026-02-03,Product Launch,Email,Email,Social Post,459,286,18,64.67,2644.72
+2026-02-04,Seasonal Promotion,Instagram,Paid Social,Landing Page,577,309,15,278.28,2178.6
+2026-02-05,Lead Generation,Instagram,Paid Social,Email Newsletter,497,285,28,42.21,4045.11
+2026-02-06,Lead Generation,Facebook,Paid Social,Blog Article,608,345,26,145.61,1671.19
+2026-02-07,Seasonal Promotion,Facebook,Paid Social,Product Video,416,231,25,90.68,2202.54
+2026-02-08,Product Launch,Google,CPC,Email Newsletter,677,314,30,144.79,2497.97
+2026-02-09,Brand Awareness,Instagram,Paid Social,Email Newsletter,530,123,12,220.91,765.28
+2026-02-10,Lead Generation,Facebook,Paid Social,Product Video,582,283,22,424.48,1470.12
+2026-02-11,Product Launch,Google,CPC,Social Post,723,519,48,33.85,7392.62
+2026-02-12,Seasonal Promotion,Instagram,Paid Social,Landing Page,445,141,5,296.02,707.46
+2026-02-13,Seasonal Promotion,Instagram,Paid Social,Landing Page,352,220,14,99.89,1783.33
+2026-02-14,Seasonal Promotion,Facebook,Paid Social,Blog Article,467,126,8,91.73,1106.5
+2026-02-15,Brand Awareness,Facebook,Paid Social,Product Video,335,101,14,229.24,575.32
+2026-02-16,Product Launch,Google,CPC,Blog Article,688,155,17,240.22,2683.72
+2026-02-17,Lead Generation,Google,CPC,Email Newsletter,717,174,17,41.59,2648.95
+2026-02-18,Seasonal Promotion,Google,CPC,Blog Article,721,311,35,433.11,1756.85
+2026-02-19,Lead Generation,Instagram,Paid Social,Landing Page,303,98,9,353.07,1448.79
+2026-02-20,Seasonal Promotion,Facebook,Paid Social,Landing Page,655,382,17,88.65,2614.82
+2026-02-21,Brand Awareness,Email,Email,Email Newsletter,799,164,15,149.6,1067.31
+2026-02-22,Brand Awareness,Google,CPC,Landing Page,96,38,5,316.34,605.88
+2026-02-23,Brand Awareness,Google,CPC,Product Video,749,150,2,305.33,176.83
+2026-02-24,Lead Generation,Instagram,Paid Social,Product Video,275,118,2,293.86,228.36
+2026-02-25,Product Launch,Google,CPC,Landing Page,627,217,2,231.44,160.02
+2026-02-26,Brand Awareness,Instagram,Paid Social,Product Video,141,47,5,182.72,208.93
+2026-02-27,Lead Generation,Instagram,Paid Social,Landing Page,896,630,26,165.05,1514.23
+2026-02-28,Lead Generation,Instagram,Paid Social,Landing Page,190,119,6,174.29,247.17
+2026-03-01,Seasonal Promotion,Facebook,Paid Social,Landing Page,859,379,11,434.07,1833.17
+2026-03-02,Brand Awareness,Instagram,Paid Social,Product Video,707,439,51,66.7,5994.04
+2026-03-03,Seasonal Promotion,Google,CPC,Landing Page,129,58,7,355.53,1115.1
+2026-03-04,Lead Generation,Email,Email,Email Newsletter,834,432,6,83.04,926.26
+2026-03-05,Brand Awareness,Email,Email,Email Newsletter,857,607,53,379.81,8549.29
+2026-03-06,Seasonal Promotion,Google,CPC,Blog Article,545,149,7,69.13,265.94
+2026-03-07,Lead Generation,YouTube,Video,Product Video,798,537,19,200.25,1913.89
+2026-03-08,Lead Generation,Google,CPC,Email Newsletter,753,351,17,56.79,1251.09
+2026-03-09,Lead Generation,Facebook,Paid Social,Email Newsletter,434,206,16,27.03,648.68
+2026-03-10,Seasonal Promotion,Google,CPC,Landing Page,274,181,13,82.21,1211.67
+2026-03-11,Lead Generation,Facebook,Paid Social,Social Post,793,351,11,74.36,1850.14
+2026-03-12,Product Launch,Google,CPC,Blog Article,102,63,5,170.61,224.79
+2026-03-13,Brand Awareness,Email,Email,Blog Article,237,47,1,56.66,151.05
+2026-03-14,Brand Awareness,Facebook,Paid Social,Product Video,777,446,6,283.07,738.07
+2026-03-15,Product Launch,YouTube,Video,Email Newsletter,387,83,6,75.73,690.99
+2026-03-16,Seasonal Promotion,Google,CPC,Social Post,301,124,21,71.22,1854.69
+2026-03-17,Lead Generation,Instagram,Paid Social,Email Newsletter,149,58,5,194.04,727.94
+2026-03-18,Seasonal Promotion,Facebook,Paid Social,Blog Article,517,93,1,313.8,84.55
+2026-03-19,Lead Generation,Google,CPC,Product Video,340,106,2,65.74,153.37
+2026-03-20,Product Launch,Instagram,Paid Social,Email Newsletter,320,114,8,97.88,492.49
+2026-03-21,Product Launch,Facebook,Paid Social,Email Newsletter,235,62,2,281.26,258.55
+2026-03-22,Seasonal Promotion,Email,Email,Product Video,681,392,40,138.12,3850.6
+2026-03-23,Lead Generation,Google,CPC,Landing Page,450,91,3,314.86,349.4
+2026-03-24,Brand Awareness,Facebook,Paid Social,Landing Page,308,164,11,165.38,1499.18
+2026-03-25,Lead Generation,YouTube,Video,Product Video,428,168,9,445.92,1237.35
+2026-03-26,Lead Generation,Facebook,Paid Social,Product Video,894,179,15,302.35,956.57
+2026-03-27,Product Launch,Email,Email,Blog Article,669,215,17,380.31,930.42
+2026-03-28,Seasonal Promotion,Google,CPC,Landing Page,710,287,21,215.08,3748.85
+2026-03-29,Brand Awareness,Facebook,Paid Social,Landing Page,488,235,5,309.65,461.93
+2026-03-30,Lead Generation,Facebook,Paid Social,Blog Article,199,39,3,275.43,212.74
+2026-03-31,Lead Generation,Google,CPC,Email Newsletter,517,287,9,208.42,596.85
+2026-01-01,Brand Awareness,Instagram,Paid Social,Blog Article,544,131,7,211.73,685.26
+2026-01-02,Seasonal Promotion,YouTube,Video,Social Post,481,299,10,47.66,960.08
+2026-01-03,Brand Awareness,Instagram,Paid Social,Social Post,486,255,4,359.38,236.88
+2026-01-04,Seasonal Promotion,Google,CPC,Product Video,848,594,44,104.05,4279.52
+2026-01-05,Product Launch,Facebook,Paid Social,Social Post,555,295,7,121.72,1143.19
+2026-01-06,Lead Generation,Google,CPC,Email Newsletter,124,69,6,47.46,906.94
+2026-01-07,Brand Awareness,Google,CPC,Blog Article,747,224,9,30.39,1263.93
+2026-01-08,Product Launch,Google,CPC,Email Newsletter,618,362,9,131.76,823.36
+2026-01-09,Lead Generation,Google,CPC,Social Post,239,108,10,402.49,1393.55
+2026-01-10,Seasonal Promotion,YouTube,Video,Social Post,824,589,19,364.96,2440.25
+2026-01-11,Product Launch,Google,CPC,Social Post,749,337,17,329.3,814.06
+2026-01-12,Brand Awareness,Instagram,Paid Social,Landing Page,775,286,19,382.99,3287.85
+2026-01-13,Brand Awareness,Google,CPC,Email Newsletter,88,41,3,276.14,205.44
+2026-01-14,Seasonal Promotion,Facebook,Paid Social,Email Newsletter,789,189,10,383.24,1189.61
+2026-01-15,Brand Awareness,Facebook,Paid Social,Product Video,449,313,19,339.63,1709.27
+2026-01-16,Product Launch,Facebook,Paid Social,Landing Page,356,93,11,408.93,1789.88
+2026-01-17,Product Launch,Facebook,Paid Social,Product Video,799,556,53,134.02,5696.59
+2026-01-18,Seasonal Promotion,Facebook,Paid Social,Landing Page,853,388,21,293.14,2318.56
+2026-01-19,Lead Generation,Google,CPC,Social Post,819,339,12,320.39,1953.23
+2026-01-20,Product Launch,Google,CPC,Product Video,878,492,17,143.8,2753.66
+2026-01-21,Lead Generation,Facebook,Paid Social,Landing Page,500,325,28,90.4,4542.28
+2026-01-22,Seasonal Promotion,Google,CPC,Blog Article,185,131,2,287.32,162.47
+2026-01-23,Product Launch,Google,CPC,Email Newsletter,134,82,2,368.95,116.72
+2026-01-24,Lead Generation,Google,CPC,Blog Article,81,38,2,433.56,130.54
+2026-01-25,Brand Awareness,Instagram,Paid Social,Product Video,425,251,20,247.41,1156.7
+2026-01-26,Brand Awareness,Facebook,Paid Social,Product Video,246,161,11,244.6,1452.82
+2026-01-27,Product Launch,Email,Email,Blog Article,828,200,10,74.36,946.17
+2026-01-28,Brand Awareness,Facebook,Paid Social,Product Video,169,114,7,235.5,563.91
+2026-01-29,Brand Awareness,Email,Email,Landing Page,692,465,53,81.61,7158.39
+2026-01-30,Product Launch,Facebook,Paid Social,Blog Article,640,378,14,228.51,1045.31
+2026-01-31,Lead Generation,Instagram,Paid Social,Email Newsletter,684,390,27,112.86,3837.57
+2026-02-01,Product Launch,Instagram,Paid Social,Email Newsletter,298,143,11,335.15,1906.58
+2026-02-02,Lead Generation,Email,Email,Landing Page,131,94,4,34.76,598.38
+2026-02-03,Seasonal Promotion,Facebook,Paid Social,Landing Page,282,104,9,392.8,1274.08
+2026-02-04,Seasonal Promotion,YouTube,Video,Social Post,825,442,15,128.54,1970.93
+2026-02-05,Product Launch,Email,Email,Landing Page,211,135,2,220.34,178.49
+2026-02-06,Seasonal Promotion,Instagram,Paid Social,Social Post,135,67,8,32.72,1373.64
+2026-02-07,Product Launch,Google,CPC,Email Newsletter,562,276,20,93.03,2881.11
+2026-02-08,Brand Awareness,Google,CPC,Landing Page,602,320,9,436.5,900.52
+2026-02-09,Seasonal Promotion,Google,CPC,Social Post,260,95,9,26.48,984.36
+2026-02-10,Product Launch,Google,CPC,Product Video,427,239,4,89.66,211.31
+2026-02-11,Lead Generation,Instagram,Paid Social,Blog Article,494,287,25,416.5,2752.72
+2026-02-12,Brand Awareness,Google,CPC,Social Post,870,419,34,119.52,5330.58
+2026-02-13,Brand Awareness,Google,CPC,Social Post,211,81,5,395.82,341.56
+2026-02-14,Product Launch,Facebook,Paid Social,Product Video,169,117,8,265.24,861.99
+2026-02-15,Brand Awareness,Instagram,Paid Social,Email Newsletter,816,455,32,278.78,3129.68
+2026-02-16,Brand Awareness,Instagram,Paid Social,Landing Page,850,598,68,223.37,4917.02
+2026-02-17,Lead Generation,Google,CPC,Blog Article,872,564,36,204.14,5453.48
+2026-02-18,Lead Generation,YouTube,Video,Product Video,720,234,5,22.58,257.94
+2026-02-19,Brand Awareness,Google,CPC,Product Video,211,121,5,111.18,253.73
+2026-02-20,Product Launch,Google,CPC,Email Newsletter,417,190,10,69.54,947.29
+2026-02-21,Product Launch,Email,Email,Social Post,280,91,7,16.25,679.33
+2026-02-22,Brand Awareness,Google,CPC,Social Post,891,441,17,309.61,744.04
+2026-02-23,Seasonal Promotion,YouTube,Video,Email Newsletter,555,337,9,320.57,1351.02
+2026-02-24,Seasonal Promotion,Facebook,Paid Social,Blog Article,661,193,10,58.48,454.39
+2026-02-25,Lead Generation,Google,CPC,Social Post,831,289,33,306.21,3667.58
+2026-02-26,Lead Generation,Instagram,Paid Social,Product Video,189,132,11,159.61,1794.23
+2026-02-27,Seasonal Promotion,Google,CPC,Social Post,776,247,24,222.49,1509.15
+2026-02-28,Brand Awareness,Email,Email,Product Video,281,128,8,74.68,785.4
+2026-03-01,Product Launch,YouTube,Video,Email Newsletter,109,47,6,273.3,927.3
+2026-03-02,Product Launch,Google,CPC,Product Video,102,67,4,211.21,174.1
+2026-03-03,Lead Generation,YouTube,Video,Social Post,750,320,12,68.57,1675.91
+2026-03-04,Lead Generation,Instagram,Paid Social,Product Video,325,230,6,229.96,355.11
+2026-03-05,Seasonal Promotion,Instagram,Paid Social,Landing Page,576,153,7,150.45,884.79
+2026-03-06,Product Launch,Instagram,Paid Social,Social Post,592,375,27,186.2,2428.9
+2026-03-07,Seasonal Promotion,Facebook,Paid Social,Blog Article,186,76,1,134.68,144.03
+2026-03-08,Seasonal Promotion,Instagram,Paid Social,Social Post,527,338,25,21.42,3038.54
+2026-03-09,Seasonal Promotion,Email,Email,Product Video,352,177,5,18.68,243.77
+2026-03-10,Product Launch,Google,CPC,Email Newsletter,151,64,1,132.88,147.72
+2026-03-11,Seasonal Promotion,YouTube,Video,Landing Page,439,98,12,194.94,843.44
+2026-03-12,Product Launch,Google,CPC,Landing Page,567,310,15,376.95,1559.93
+2026-03-13,Lead Generation,Email,Email,Product Video,401,148,10,440.04,1098.76
+2026-03-14,Lead Generation,Facebook,Paid Social,Product Video,125,46,3,182.1,373.38
+2026-03-15,Seasonal Promotion,Google,CPC,Landing Page,617,279,18,344.84,2838.74
+2026-03-16,Lead Generation,Facebook,Paid Social,Product Video,141,70,5,351.12,312.78
+2026-03-17,Seasonal Promotion,Instagram,Paid Social,Social Post,209,84,6,180.12,979.92
+2026-03-18,Lead Generation,Email,Email,Landing Page,152,62,3,139.32,252.07
+2026-03-19,Lead Generation,Google,CPC,Email Newsletter,491,139,8,68.73,1404.14
+2026-03-20,Lead Generation,Instagram,Paid Social,Social Post,342,68,5,21.51,799.4
+2026-03-21,Product Launch,Instagram,Paid Social,Blog Article,690,308,20,438.58,1862.09
+2026-03-22,Product Launch,Google,CPC,Blog Article,272,193,21,445.91,2936.01
+2026-03-23,Seasonal Promotion,Facebook,Paid Social,Product Video,572,128,4,102.79,693.03
+2026-03-24,Lead Generation,YouTube,Video,Product Video,552,221,5,116.52,412.86
+2026-03-25,Seasonal Promotion,Google,CPC,Product Video,172,51,2,156.27,223.25
+2026-03-26,Product Launch,Facebook,Paid Social,Landing Page,651,345,26,261.76,2560.9
+2026-03-27,Brand Awareness,Facebook,Paid Social,Blog Article,265,119,1,309.87,50.76
+2026-03-28,Lead Generation,Google,CPC,Email Newsletter,475,291,31,288.26,3882.44
+2026-03-29,Product Launch,Facebook,Paid Social,Social Post,132,39,0,417.93,0.0
+2026-03-30,Seasonal Promotion,Instagram,Paid Social,Social Post,416,193,14,222.78,2148.72
+2026-03-31,Product Launch,Email,Email,Social Post,742,529,30,277.21,3949.73
+2026-01-01,Brand Awareness,Email,Email,Email Newsletter,745,275,19,273.64,2734.49
+2026-01-02,Lead Generation,Email,Email,Landing Page,424,193,6,128.33,1003.56
+2026-01-03,Brand Awareness,Facebook,Paid Social,Social Post,654,373,28,295.12,3849.4
+2026-01-04,Brand Awareness,YouTube,Video,Social Post,542,117,6,229.92,687.24
+2026-01-05,Lead Generation,Instagram,Paid Social,Product Video,713,407,31,326.86,3230.11
+2026-01-06,Lead Generation,Facebook,Paid Social,Social Post,531,200,19,91.43,2252.95
+2026-01-07,Seasonal Promotion,Facebook,Paid Social,Blog Article,844,397,13,261.8,1913.26
+2026-01-08,Seasonal Promotion,Facebook,Paid Social,Email Newsletter,283,196,7,372.01,444.71
+2026-01-09,Brand Awareness,Email,Email,Email Newsletter,593,416,20,152.83,2524.67
+2026-01-10,Lead Generation,Instagram,Paid Social,Social Post,124,23,0,127.08,0.0
+2026-01-11,Lead Generation,Facebook,Paid Social,Email Newsletter,205,118,9,337.79,1284.81
+2026-01-12,Lead Generation,YouTube,Video,Landing Page,570,265,26,368.03,1113.0
+2026-01-13,Seasonal Promotion,Google,CPC,Landing Page,521,369,7,120.87,1227.07
+2026-01-14,Brand Awareness,Facebook,Paid Social,Landing Page,102,20,4,441.2,335.62
+2026-01-15,Seasonal Promotion,Facebook,Paid Social,Blog Article,254,128,5,406.37,175.69
+2026-01-16,Seasonal Promotion,Google,CPC,Product Video,252,62,2,59.67,284.17
+2026-01-17,Brand Awareness,YouTube,Video,Social Post,172,49,0,433.45,0.0
+2026-01-18,Seasonal Promotion,Facebook,Paid Social,Product Video,347,158,12,111.23,1062.31
+2026-01-19,Brand Awareness,Facebook,Paid Social,Blog Article,141,91,3,191.89,179.18
+2026-01-20,Product Launch,Google,CPC,Blog Article,304,65,5,328.06,861.85
+2026-01-21,Brand Awareness,Facebook,Paid Social,Email Newsletter,155,46,2,361.55,203.93
+2026-01-22,Seasonal Promotion,Google,CPC,Landing Page,894,217,27,379.92,4057.1
+2026-01-23,Lead Generation,Google,CPC,Email Newsletter,679,396,13,157.73,1359.51
+2026-01-24,Lead Generation,Instagram,Paid Social,Landing Page,766,456,38,160.91,2624.45
+2026-01-25,Lead Generation,Google,CPC,Product Video,742,363,6,34.47,768.03
+2026-01-26,Product Launch,Instagram,Paid Social,Blog Article,356,92,10,310.41,1120.46
+2026-01-27,Seasonal Promotion,Email,Email,Social Post,560,309,13,188.63,467.78
+2026-01-28,Product Launch,YouTube,Video,Landing Page,792,267,27,214.6,4277.68
+2026-01-29,Lead Generation,Facebook,Paid Social,Landing Page,433,108,5,309.4,273.58
+2026-01-30,Seasonal Promotion,Google,CPC,Product Video,663,175,11,347.98,536.34
+2026-01-31,Seasonal Promotion,Email,Email,Email Newsletter,200,118,11,257.94,1556.85
+2026-02-01,Product Launch,YouTube,Video,Social Post,554,342,35,430.22,2204.9
+2026-02-02,Lead Generation,Google,CPC,Landing Page,368,180,22,196.58,3060.21
+2026-02-03,Product Launch,Google,CPC,Landing Page,518,99,6,334.92,775.05
+2026-02-04,Brand Awareness,Facebook,Paid Social,Blog Article,375,265,25,127.6,2457.01
+2026-02-05,Brand Awareness,Instagram,Paid Social,Product Video,372,80,3,156.34,175.89
+2026-02-06,Product Launch,Instagram,Paid Social,Landing Page,470,225,17,430.85,917.1
+2026-02-07,Product Launch,YouTube,Video,Product Video,657,364,17,17.45,3016.14
+2026-02-08,Lead Generation,Instagram,Paid Social,Landing Page,581,117,4,238.7,596.5
+2026-02-09,Seasonal Promotion,Instagram,Paid Social,Social Post,573,355,9,326.28,674.09
+2026-02-10,Product Launch,Google,CPC,Product Video,442,205,7,60.71,272.29
+2026-02-11,Brand Awareness,Facebook,Paid Social,Social Post,237,169,5,100.59,446.04
+2026-02-12,Seasonal Promotion,Instagram,Paid Social,Email Newsletter,862,447,32,262.53,2465.1
+2026-02-13,Product Launch,Instagram,Paid Social,Email Newsletter,752,324,42,247.64,4599.89
+2026-02-14,Product Launch,Email,Email,Email Newsletter,628,130,11,324.61,466.27
+2026-02-15,Seasonal Promotion,YouTube,Video,Landing Page,757,360,6,38.75,488.73
+2026-02-16,Product Launch,Instagram,Paid Social,Social Post,638,411,40,323.79,5789.69
+2026-02-17,Product Launch,Facebook,Paid Social,Product Video,618,316,30,52.35,1738.39
+2026-02-18,Brand Awareness,Google,CPC,Social Post,225,137,4,96.45,353.66
+2026-02-19,Lead Generation,Google,CPC,Blog Article,759,196,23,313.87,1069.24
+2026-02-20,Product Launch,YouTube,Video,Email Newsletter,252,135,13,246.12,1307.86
+2026-02-21,Product Launch,Google,CPC,Social Post,725,180,8,136.82,746.91
+2026-02-22,Product Launch,Instagram,Paid Social,Product Video,558,362,32,35.65,1290.99
+2026-02-23,Brand Awareness,Facebook,Paid Social,Social Post,842,484,32,201.51,2404.32
+2026-02-24,Seasonal Promotion,Facebook,Paid Social,Product Video,147,55,4,407.25,512.58
+2026-02-25,Lead Generation,Facebook,Paid Social,Blog Article,188,125,7,396.9,300.26
+2026-02-26,Seasonal Promotion,Facebook,Paid Social,Landing Page,94,41,0,31.03,0.0
+2026-02-27,Product Launch,YouTube,Video,Email Newsletter,551,245,14,76.45,1050.54
+2026-02-28,Seasonal Promotion,Instagram,Paid Social,Landing Page,672,447,44,88.71,6538.93
+2026-03-01,Lead Generation,YouTube,Video,Social Post,838,286,27,372.91,3091.85
+2026-03-02,Brand Awareness,Google,CPC,Blog Article,866,355,16,179.84,2752.39
+2026-03-03,Lead Generation,Google,CPC,Landing Page,177,107,4,29.99,270.06
+2026-03-04,Brand Awareness,Google,CPC,Blog Article,189,109,14,184.61,1138.41
+2026-03-05,Brand Awareness,YouTube,Video,Blog Article,710,334,11,239.18,1249.62
+2026-03-06,Brand Awareness,Google,CPC,Social Post,693,345,14,335.71,683.17
+2026-03-07,Seasonal Promotion,Instagram,Paid Social,Email Newsletter,619,391,18,215.74,881.93
+2026-03-08,Seasonal Promotion,Google,CPC,Blog Article,184,82,5,446.8,292.1
+2026-03-09,Product Launch,Instagram,Paid Social,Social Post,841,529,44,19.2,4309.87
+2026-03-10,Product Launch,Google,CPC,Product Video,160,108,13,325.57,745.43
+2026-03-11,Brand Awareness,Google,CPC,Email Newsletter,616,325,16,227.78,1116.63
+2026-03-12,Product Launch,Facebook,Paid Social,Landing Page,164,114,9,366.05,463.13
+2026-03-13,Seasonal Promotion,Instagram,Paid Social,Landing Page,475,232,7,429.46,248.53
+2026-03-14,Brand Awareness,Google,CPC,Blog Article,845,425,17,168.76,1731.01
+2026-03-15,Lead Generation,Facebook,Paid Social,Landing Page,507,223,8,410.13,863.36
+2026-03-16,Brand Awareness,YouTube,Video,Landing Page,218,74,5,23.5,291.53
+2026-03-17,Lead Generation,Google,CPC,Blog Article,856,616,45,338.54,3742.9
+2026-03-18,Seasonal Promotion,Facebook,Paid Social,Email Newsletter,465,210,14,208.05,1571.04
+2026-03-19,Brand Awareness,Email,Email,Product Video,870,555,38,318.76,5277.02
+2026-03-20,Brand Awareness,Facebook,Paid Social,Social Post,462,174,1,168.03,102.01
+2026-03-21,Seasonal Promotion,Google,CPC,Product Video,235,72,8,181.58,479.94
+2026-03-22,Lead Generation,Google,CPC,Blog Article,257,53,5,235.76,771.42
+2026-03-23,Product Launch,Google,CPC,Product Video,299,207,12,439.62,1378.37
+2026-03-24,Product Launch,Facebook,Paid Social,Landing Page,302,73,2,307.01,156.52
+2026-03-25,Brand Awareness,Google,CPC,Email Newsletter,640,433,17,386.59,2797.17
+2026-03-26,Brand Awareness,YouTube,Video,Product Video,181,76,5,30.94,634.56
+2026-03-27,Brand Awareness,YouTube,Video,Landing Page,880,467,47,18.79,8331.77
+2026-03-28,Seasonal Promotion,YouTube,Video,Blog Article,665,251,13,84.81,1945.37
+2026-03-29,Brand Awareness,Instagram,Paid Social,Social Post,389,101,12,206.13,1065.76
+2026-03-30,Lead Generation,YouTube,Video,Social Post,97,50,4,321.11,374.58
+2026-03-31,Lead Generation,Instagram,Paid Social,Blog Article,898,639,38,405.0,5563.62
+2026-01-01,Brand Awareness,Email,Email,Email Newsletter,393,156,12,312.9,1683.6
+2026-01-02,Product Launch,Email,Email,Landing Page,342,199,3,196.54,129.02
+2026-01-03,Seasonal Promotion,YouTube,Video,Social Post,863,546,33,16.12,3532.77
+2026-01-04,Brand Awareness,YouTube,Video,Landing Page,549,209,6,157.31,823.16
+2026-01-05,Brand Awareness,Instagram,Paid Social,Product Video,464,180,9,371.61,605.29
+2026-01-06,Brand Awareness,Instagram,Paid Social,Social Post,113,33,4,352.74,222.58
+2026-01-07,Lead Generation,Instagram,Paid Social,Landing Page,216,115,9,211.13,1321.95
+2026-01-08,Lead Generation,Facebook,Paid Social,Landing Page,598,273,25,421.88,2330.69
+2026-01-09,Brand Awareness,Facebook,Paid Social,Landing Page,301,211,30,448.66,3963.63
+2026-01-10,Product Launch,Facebook,Paid Social,Landing Page,777,150,14,307.85,1249.31
+2026-01-11,Brand Awareness,Facebook,Paid Social,Blog Article,148,59,1,269.1,81.08
+2026-01-12,Product Launch,Email,Email,Product Video,171,84,2,255.36,256.27
+2026-01-13,Lead Generation,Facebook,Paid Social,Landing Page,239,103,6,204.15,888.03
+2026-01-14,Brand Awareness,Facebook,Paid Social,Product Video,273,89,2,376.43,293.04
+2026-01-15,Product Launch,Facebook,Paid Social,Blog Article,545,115,9,186.03,468.83
+2026-01-16,Lead Generation,Google,CPC,Social Post,572,150,11,160.46,769.28
+2026-01-17,Seasonal Promotion,Email,Email,Product Video,533,223,5,235.84,506.94
+2026-01-18,Seasonal Promotion,Email,Email,Email Newsletter,826,500,34,387.73,2507.38
+2026-01-19,Seasonal Promotion,YouTube,Video,Social Post,836,561,8,166.32,935.91
+2026-01-20,Product Launch,Facebook,Paid Social,Email Newsletter,852,271,12,16.68,1685.95
+2026-01-21,Product Launch,Facebook,Paid Social,Social Post,852,177,2,429.39,268.37
+2026-01-22,Seasonal Promotion,Facebook,Paid Social,Landing Page,244,159,7,347.05,544.08
+2026-01-23,Lead Generation,Facebook,Paid Social,Product Video,289,203,20,250.16,1393.22
+2026-01-24,Product Launch,Instagram,Paid Social,Blog Article,490,135,8,334.87,562.14
+2026-01-25,Brand Awareness,Email,Email,Product Video,157,45,3,225.28,201.93
+2026-01-26,Product Launch,Instagram,Paid Social,Landing Page,720,262,19,72.83,2287.11
+2026-01-27,Seasonal Promotion,Instagram,Paid Social,Product Video,741,261,19,438.17,1920.44
+2026-01-28,Seasonal Promotion,Instagram,Paid Social,Email Newsletter,553,194,14,104.98,2094.26
+2026-01-29,Product Launch,Google,CPC,Social Post,553,388,28,277.58,2350.44
+2026-01-30,Brand Awareness,Google,CPC,Product Video,669,388,23,131.94,1038.0
+2026-01-31,Seasonal Promotion,Instagram,Paid Social,Blog Article,82,37,1,320.89,114.31
+2026-02-01,Product Launch,Email,Email,Blog Article,556,245,12,100.64,841.48
+2026-02-02,Brand Awareness,Email,Email,Email Newsletter,697,140,4,339.66,409.18
+2026-02-03,Seasonal Promotion,Google,CPC,Social Post,231,115,4,33.85,291.56
+2026-02-04,Product Launch,Google,CPC,Landing Page,862,457,46,158.29,6335.56
+2026-02-05,Brand Awareness,Google,CPC,Email Newsletter,374,128,6,301.71,675.88
+2026-02-06,Product Launch,YouTube,Video,Blog Article,651,252,20,47.21,3479.43
+2026-02-07,Brand Awareness,Facebook,Paid Social,Product Video,374,193,22,430.33,1368.42
+2026-02-08,Lead Generation,Instagram,Paid Social,Social Post,95,36,2,193.75,323.28
+2026-02-09,Seasonal Promotion,YouTube,Video,Email Newsletter,883,581,17,201.25,2201.24
+2026-02-10,Lead Generation,Facebook,Paid Social,Social Post,852,542,14,206.56,499.65
+2026-02-11,Seasonal Promotion,Instagram,Paid Social,Email Newsletter,322,155,2,285.94,158.64
+2026-02-12,Lead Generation,Google,CPC,Product Video,115,59,1,314.23,109.48
+2026-02-13,Brand Awareness,Instagram,Paid Social,Blog Article,285,195,9,408.38,1170.15
+2026-02-14,Product Launch,Instagram,Paid Social,Social Post,107,68,4,126.51,200.79
+2026-02-15,Brand Awareness,YouTube,Video,Email Newsletter,196,63,6,84.93,918.29
+2026-02-16,Seasonal Promotion,Facebook,Paid Social,Social Post,747,152,8,243.35,296.37
+2026-02-17,Brand Awareness,Email,Email,Email Newsletter,817,517,54,418.22,9507.31
+2026-02-18,Lead Generation,Email,Email,Product Video,748,517,28,425.7,1361.38
+2026-02-19,Lead Generation,Email,Email,Landing Page,125,45,1,116.03,173.05
+2026-02-20,Brand Awareness,Instagram,Paid Social,Social Post,859,167,17,252.29,2604.82
+2026-02-21,Product Launch,Email,Email,Blog Article,562,394,36,15.98,2517.72
+2026-02-22,Brand Awareness,Email,Email,Email Newsletter,323,167,4,427.12,379.64
+2026-02-23,Product Launch,Google,CPC,Email Newsletter,479,186,23,272.41,2776.48
+2026-02-24,Brand Awareness,Facebook,Paid Social,Landing Page,737,133,12,229.06,565.29
+2026-02-25,Product Launch,Email,Email,Landing Page,219,88,8,420.05,522.8
+2026-02-26,Brand Awareness,Instagram,Paid Social,Social Post,323,179,11,410.36,1506.37
+2026-02-27,Seasonal Promotion,YouTube,Video,Blog Article,562,276,14,398.65,1802.02
+2026-02-28,Brand Awareness,Google,CPC,Landing Page,595,409,8,194.63,425.71
+2026-03-01,Lead Generation,YouTube,Video,Blog Article,427,200,7,443.34,741.02
+2026-03-02,Lead Generation,Google,CPC,Product Video,505,361,14,48.46,1662.21
+2026-03-03,Lead Generation,Google,CPC,Landing Page,751,516,16,59.39,1346.8
+2026-03-04,Brand Awareness,Google,CPC,Product Video,796,162,10,245.11,1005.57
+2026-03-05,Lead Generation,YouTube,Video,Email Newsletter,243,67,7,319.14,271.52
+2026-03-06,Lead Generation,Google,CPC,Social Post,238,120,4,426.75,562.1
+2026-03-07,Seasonal Promotion,Google,CPC,Email Newsletter,848,419,18,330.55,1612.07
+2026-03-08,Lead Generation,Instagram,Paid Social,Email Newsletter,805,555,26,318.85,3205.12
+2026-03-09,Brand Awareness,Facebook,Paid Social,Social Post,612,409,23,197.44,2651.99
+2026-03-10,Product Launch,Google,CPC,Email Newsletter,338,112,3,162.04,368.1
+2026-03-11,Product Launch,Instagram,Paid Social,Social Post,289,84,4,238.08,441.93
+2026-03-12,Seasonal Promotion,Instagram,Paid Social,Social Post,264,186,15,119.91,1274.88
+2026-03-13,Seasonal Promotion,Facebook,Paid Social,Landing Page,533,163,5,307.33,673.89
+2026-03-14,Lead Generation,YouTube,Video,Product Video,211,148,13,249.75,597.34
+2026-03-15,Product Launch,YouTube,Video,Email Newsletter,592,289,18,125.78,2601.39
+2026-03-16,Brand Awareness,Facebook,Paid Social,Blog Article,518,353,17,286.42,2571.13
+2026-03-17,Product Launch,Instagram,Paid Social,Social Post,777,188,25,240.83,3139.69
+2026-03-18,Product Launch,Google,CPC,Landing Page,850,163,15,273.0,1178.04
+2026-03-19,Brand Awareness,Facebook,Paid Social,Email Newsletter,406,147,17,201.46,2994.25
+2026-03-20,Lead Generation,Instagram,Paid Social,Email Newsletter,270,58,6,195.27,916.41
+2026-03-21,Brand Awareness,Facebook,Paid Social,Social Post,722,258,23,74.84,3133.15
+2026-03-22,Brand Awareness,Google,CPC,Social Post,437,133,8,279.42,1316.73
+2026-03-23,Seasonal Promotion,Google,CPC,Social Post,838,386,23,431.72,4121.99
+2026-03-24,Brand Awareness,Facebook,Paid Social,Social Post,374,99,2,37.75,184.45
+2026-03-25,Brand Awareness,Google,CPC,Social Post,679,428,32,123.53,4644.03
+2026-03-26,Seasonal Promotion,Instagram,Paid Social,Product Video,116,73,9,434.58,1534.02
+2026-03-27,Brand Awareness,Google,CPC,Email Newsletter,679,250,12,439.03,1683.48
+2026-03-28,Seasonal Promotion,Google,CPC,Product Video,775,452,49,273.05,4509.71
+2026-03-29,Product Launch,Facebook,Paid Social,Landing Page,166,45,5,166.97,356.1
+2026-03-30,Lead Generation,Email,Email,Social Post,169,31,2,308.04,150.54
+2026-03-31,Product Launch,Google,CPC,Blog Article,362,203,8,216.84,1152.72
+2026-01-01,Product Launch,Google,CPC,Email Newsletter,423,161,22,152.53,869.18
+2026-01-02,Seasonal Promotion,Facebook,Paid Social,Social Post,247,117,16,148.04,1554.35
+2026-01-03,Brand Awareness,Google,CPC,Landing Page,843,579,53,262.09,8013.43
+2026-01-04,Brand Awareness,Facebook,Paid Social,Product Video,237,125,3,107.53,402.95
+2026-01-05,Product Launch,Email,Email,Blog Article,158,91,3,307.25,259.34
+2026-01-06,Product Launch,Email,Email,Product Video,498,258,3,37.08,498.21
+2026-01-07,Seasonal Promotion,YouTube,Video,Social Post,686,318,31,65.25,5110.46
+2026-01-08,Brand Awareness,Google,CPC,Social Post,220,147,8,255.84,1418.42
+2026-01-09,Product Launch,Google,CPC,Email Newsletter,527,128,7,104.59,656.35
+2026-01-10,Product Launch,Instagram,Paid Social,Landing Page,552,315,28,198.99,2996.57
+2026-01-11,Product Launch,Instagram,Paid Social,Blog Article,768,210,17,268.49,1653.43
+2026-01-12,Product Launch,Instagram,Paid Social,Blog Article,628,261,17,41.48,1926.3
+2026-01-13,Seasonal Promotion,Instagram,Paid Social,Email Newsletter,795,485,29,377.92,4935.8
+2026-01-14,Lead Generation,Email,Email,Product Video,234,132,15,313.3,1612.85
+2026-01-15,Seasonal Promotion,Instagram,Paid Social,Product Video,325,204,26,160.25,1262.61
+2026-01-16,Brand Awareness,Facebook,Paid Social,Blog Article,771,412,47,358.67,3239.66
+2026-01-17,Seasonal Promotion,YouTube,Video,Landing Page,224,43,5,346.94,743.41
+2026-01-18,Brand Awareness,Facebook,Paid Social,Product Video,734,504,19,148.89,1550.71
+2026-01-19,Lead Generation,Facebook,Paid Social,Social Post,715,296,18,359.63,3088.37
+2026-01-20,Brand Awareness,Google,CPC,Social Post,205,145,2,429.2,328.86
+2026-01-21,Seasonal Promotion,Instagram,Paid Social,Landing Page,108,58,7,299.16,756.23
+2026-01-22,Lead Generation,Facebook,Paid Social,Blog Article,492,227,11,363.81,1049.34
+2026-01-23,Brand Awareness,Google,CPC,Product Video,398,242,12,367.66,453.44
+2026-01-24,Brand Awareness,Google,CPC,Landing Page,758,362,24,42.59,3621.34
+2026-01-25,Product Launch,Instagram,Paid Social,Product Video,522,208,22,244.14,1278.88
+2026-01-26,Lead Generation,YouTube,Video,Blog Article,536,98,3,85.44,365.45
+2026-01-27,Product Launch,Instagram,Paid Social,Product Video,316,98,14,140.3,1563.49
+2026-01-28,Seasonal Promotion,Facebook,Paid Social,Product Video,867,341,30,85.82,3444.61
+2026-01-29,Product Launch,Google,CPC,Email Newsletter,279,196,7,377.79,1078.18
+2026-01-30,Product Launch,Instagram,Paid Social,Social Post,694,224,10,100.65,1701.81
+2026-01-31,Seasonal Promotion,Email,Email,Product Video,746,517,11,94.45,396.9
+2026-02-01,Brand Awareness,Facebook,Paid Social,Social Post,878,320,23,254.72,3284.88
+2026-02-02,Product Launch,Instagram,Paid Social,Email Newsletter,372,227,22,78.33,2931.78
+2026-02-03,Seasonal Promotion,Email,Email,Landing Page,325,212,7,392.19,495.73
+2026-02-04,Product Launch,Facebook,Paid Social,Product Video,632,269,25,288.14,4295.89
+2026-02-05,Lead Generation,Email,Email,Landing Page,408,283,11,128.11,1376.66
+2026-02-06,Product Launch,Google,CPC,Landing Page,169,79,2,172.44,110.65
+2026-02-07,Product Launch,Facebook,Paid Social,Landing Page,478,251,10,394.11,1011.94
+2026-02-08,Product Launch,Google,CPC,Email Newsletter,886,470,25,248.31,1058.4
+2026-02-09,Seasonal Promotion,Facebook,Paid Social,Product Video,890,478,22,339.17,1600.33
+2026-02-10,Product Launch,Google,CPC,Blog Article,232,122,1,290.72,117.81
+2026-02-11,Seasonal Promotion,Instagram,Paid Social,Social Post,225,129,14,100.32,1869.47
+2026-02-12,Lead Generation,Facebook,Paid Social,Blog Article,780,522,34,236.27,3738.7
+2026-02-13,Product Launch,Google,CPC,Social Post,602,143,7,185.69,790.13
+2026-02-14,Brand Awareness,Google,CPC,Product Video,502,106,4,180.03,537.17
+2026-02-15,Lead Generation,Google,CPC,Landing Page,457,241,17,441.16,890.0
+2026-02-16,Product Launch,Facebook,Paid Social,Product Video,203,90,6,133.56,452.4
+2026-02-17,Brand Awareness,YouTube,Video,Product Video,837,185,14,314.63,1701.83
+2026-02-18,Brand Awareness,YouTube,Video,Blog Article,110,78,1,332.1,147.73
+2026-02-19,Product Launch,Instagram,Paid Social,Social Post,716,397,12,352.94,1926.0
+2026-02-20,Seasonal Promotion,Google,CPC,Blog Article,412,131,4,235.11,329.45
+2026-02-21,Lead Generation,Google,CPC,Email Newsletter,108,66,2,170.95,117.94
+2026-02-22,Product Launch,Google,CPC,Product Video,263,77,3,197.71,160.95
+2026-02-23,Seasonal Promotion,Google,CPC,Email Newsletter,109,40,1,357.34,138.77
+2026-02-24,Seasonal Promotion,Google,CPC,Blog Article,383,81,2,364.15,212.96
+2026-02-25,Brand Awareness,Email,Email,Product Video,695,315,32,112.16,3583.87
+2026-02-26,Seasonal Promotion,Facebook,Paid Social,Landing Page,867,284,17,356.46,2171.46
+2026-02-27,Lead Generation,Google,CPC,Email Newsletter,621,169,15,189.64,2034.59
+2026-02-28,Brand Awareness,Email,Email,Email Newsletter,729,416,26,375.64,1427.6
+2026-03-01,Seasonal Promotion,Google,CPC,Product Video,301,81,2,274.06,99.47
+2026-03-02,Brand Awareness,Google,CPC,Email Newsletter,767,313,40,260.8,1858.59
+2026-03-03,Product Launch,Google,CPC,Product Video,874,478,44,210.04,6631.75
+2026-03-04,Brand Awareness,Email,Email,Product Video,323,86,7,331.09,479.58
+2026-03-05,Seasonal Promotion,Instagram,Paid Social,Blog Article,620,222,26,386.96,2157.11
+2026-03-06,Seasonal Promotion,Email,Email,Landing Page,388,170,9,192.85,546.86
+2026-03-07,Seasonal Promotion,Facebook,Paid Social,Email Newsletter,184,54,5,25.28,746.68
+2026-03-08,Lead Generation,YouTube,Video,Social Post,897,642,55,151.26,8810.88
+2026-03-09,Lead Generation,Email,Email,Product Video,716,475,23,293.42,3265.58
+2026-03-10,Seasonal Promotion,Email,Email,Social Post,119,83,6,42.92,693.39
+2026-03-11,Seasonal Promotion,Google,CPC,Landing Page,545,213,6,333.07,361.54
+2026-03-12,Brand Awareness,Instagram,Paid Social,Blog Article,404,105,10,274.65,1523.56
+2026-03-13,Brand Awareness,Instagram,Paid Social,Email Newsletter,733,518,22,73.9,2675.95
+2026-03-14,Seasonal Promotion,Instagram,Paid Social,Blog Article,323,225,6,108.06,547.06
+2026-03-15,Lead Generation,Email,Email,Landing Page,568,123,4,191.7,374.04
+2026-03-16,Lead Generation,Instagram,Paid Social,Landing Page,216,41,1,147.37,162.55
+2026-03-17,Lead Generation,Instagram,Paid Social,Email Newsletter,221,98,13,290.93,501.51
+2026-03-18,Lead Generation,Facebook,Paid Social,Blog Article,660,332,20,355.86,2748.52
+2026-03-19,Brand Awareness,Email,Email,Product Video,280,110,2,146.71,162.64
+2026-03-20,Brand Awareness,Google,CPC,Blog Article,423,255,18,118.93,1691.8
+2026-03-21,Lead Generation,Email,Email,Social Post,443,136,7,284.98,656.69
+2026-03-22,Lead Generation,Facebook,Paid Social,Product Video,657,196,22,193.47,3153.66
+2026-03-23,Seasonal Promotion,Google,CPC,Blog Article,362,151,11,433.82,991.1
+2026-03-24,Lead Generation,Facebook,Paid Social,Email Newsletter,764,196,25,431.95,1664.64
+2026-03-25,Product Launch,Google,CPC,Landing Page,438,300,5,44.99,729.64
+2026-03-26,Product Launch,Email,Email,Email Newsletter,854,487,23,143.38,2476.32
+2026-03-27,Brand Awareness,Facebook,Paid Social,Blog Article,875,382,21,297.99,742.43
+2026-03-28,Product Launch,Instagram,Paid Social,Product Video,882,495,40,234.88,3252.32
+2026-03-29,Product Launch,YouTube,Video,Email Newsletter,518,335,21,39.59,1642.77
+2026-03-30,Brand Awareness,Google,CPC,Blog Article,237,134,10,262.76,1276.1
+2026-03-31,Lead Generation,Email,Email,Landing Page,569,332,22,28.88,2003.18
+2026-01-01,Lead Generation,YouTube,Video,Blog Article,759,286,22,378.71,2250.45
+2026-01-02,Brand Awareness,YouTube,Video,Email Newsletter,606,395,15,27.93,544.31
+2026-01-03,Lead Generation,Instagram,Paid Social,Blog Article,793,441,7,312.61,1148.08
+2026-01-04,Seasonal Promotion,Facebook,Paid Social,Product Video,878,558,44,370.04,3475.05
+2026-01-05,Seasonal Promotion,YouTube,Video,Social Post,435,248,19,374.74,728.98
+2026-01-06,Product Launch,Google,CPC,Product Video,355,240,17,216.16,1307.02
+2026-01-07,Product Launch,YouTube,Video,Landing Page,798,163,2,173.7,246.13
+2026-01-08,Product Launch,Facebook,Paid Social,Blog Article,133,43,6,185.95,287.6
+2026-01-09,Brand Awareness,Instagram,Paid Social,Social Post,502,317,26,387.8,4365.96
+2026-01-10,Lead Generation,Facebook,Paid Social,Blog Article,725,207,13,274.34,1728.43
+2026-01-11,Seasonal Promotion,Facebook,Paid Social,Product Video,136,73,7,70.04,1075.8
+2026-01-12,Product Launch,Instagram,Paid Social,Email Newsletter,105,38,2,66.08,130.13
+2026-01-13,Brand Awareness,Google,CPC,Blog Article,529,329,20,303.04,2270.38
+2026-01-14,Product Launch,Google,CPC,Social Post,262,79,5,183.6,578.56
+2026-01-15,Product Launch,YouTube,Video,Product Video,887,390,33,367.86,2980.62
+2026-01-16,Seasonal Promotion,YouTube,Video,Blog Article,379,170,10,382.85,575.15
+2026-01-17,Lead Generation,Instagram,Paid Social,Email Newsletter,749,381,30,126.88,3704.41
+2026-01-18,Lead Generation,Facebook,Paid Social,Product Video,612,141,11,270.48,426.25
+2026-01-19,Brand Awareness,Instagram,Paid Social,Landing Page,744,261,7,425.63,476.21
+2026-01-20,Seasonal Promotion,Instagram,Paid Social,Landing Page,120,68,2,174.97,102.72
+2026-01-21,Product Launch,Facebook,Paid Social,Product Video,645,455,34,215.78,1720.19
+2026-01-22,Seasonal Promotion,Google,CPC,Product Video,414,147,16,266.56,1699.65
+2026-01-23,Lead Generation,Facebook,Paid Social,Email Newsletter,433,116,3,309.54,115.77
+2026-01-24,Brand Awareness,Google,CPC,Landing Page,820,589,33,58.43,3073.43
+2026-01-25,Brand Awareness,YouTube,Video,Email Newsletter,184,107,10,301.7,1022.9
+2026-01-26,Lead Generation,Facebook,Paid Social,Social Post,506,162,7,260.95,493.96
+2026-01-27,Seasonal Promotion,Facebook,Paid Social,Landing Page,464,325,17,27.7,2673.62
+2026-01-28,Brand Awareness,Instagram,Paid Social,Social Post,421,132,17,180.65,927.47
+2026-01-29,Brand Awareness,Google,CPC,Blog Article,732,520,64,440.3,5282.11
+2026-01-30,Seasonal Promotion,Facebook,Paid Social,Blog Article,643,133,23,352.16,3411.89
+2026-01-31,Lead Generation,Facebook,Paid Social,Blog Article,605,304,30,171.89,4022.27
+2026-02-01,Lead Generation,Email,Email,Email Newsletter,868,295,11,125.05,981.54
+2026-02-02,Product Launch,Instagram,Paid Social,Landing Page,858,444,43,321.64,6355.46
+2026-02-03,Product Launch,Email,Email,Blog Article,251,118,11,202.0,1955.79
+2026-02-04,Seasonal Promotion,Google,CPC,Email Newsletter,259,68,5,386.01,832.9
+2026-02-05,Lead Generation,Email,Email,Product Video,132,78,9,276.38,373.73
+2026-02-06,Brand Awareness,Email,Email,Blog Article,411,279,42,222.23,2550.55
+2026-02-07,Product Launch,Facebook,Paid Social,Blog Article,163,106,6,49.6,562.56
+2026-02-08,Lead Generation,Email,Email,Email Newsletter,149,40,0,421.31,0.0
+2026-02-09,Brand Awareness,Google,CPC,Product Video,726,275,11,20.82,1127.31
+2026-02-10,Seasonal Promotion,Email,Email,Social Post,538,283,11,125.5,1296.31
+2026-02-11,Product Launch,Google,CPC,Product Video,851,561,30,56.54,4270.57
+2026-02-12,Product Launch,Facebook,Paid Social,Blog Article,350,152,10,40.86,424.5
+2026-02-13,Seasonal Promotion,Instagram,Paid Social,Blog Article,591,121,7,300.66,1085.7
+2026-02-14,Lead Generation,Facebook,Paid Social,Landing Page,81,28,0,378.71,0.0
+2026-02-15,Seasonal Promotion,Instagram,Paid Social,Blog Article,553,219,23,24.89,3395.27
+2026-02-16,Seasonal Promotion,Facebook,Paid Social,Product Video,639,352,24,297.19,2948.11
+2026-02-17,Seasonal Promotion,Google,CPC,Email Newsletter,309,130,10,346.92,730.72
+2026-02-18,Product Launch,Instagram,Paid Social,Social Post,846,504,45,436.38,5318.07
+2026-02-19,Lead Generation,Google,CPC,Landing Page,898,246,8,217.06,765.9
+2026-02-20,Product Launch,Facebook,Paid Social,Social Post,110,50,7,119.28,258.12
+2026-02-21,Product Launch,Instagram,Paid Social,Landing Page,772,369,15,306.25,1753.95
+2026-02-22,Brand Awareness,Email,Email,Email Newsletter,863,465,32,320.34,4117.43
+2026-02-23,Seasonal Promotion,Facebook,Paid Social,Email Newsletter,372,117,16,259.06,1491.84
+2026-02-24,Seasonal Promotion,Email,Email,Landing Page,435,91,2,103.43,245.25
+2026-02-25,Lead Generation,Email,Email,Landing Page,193,81,9,230.91,584.03
+2026-02-26,Seasonal Promotion,Instagram,Paid Social,Landing Page,846,406,20,240.22,1214.89
+2026-02-27,Lead Generation,Instagram,Paid Social,Blog Article,857,481,23,137.93,2614.87
+2026-02-28,Product Launch,Instagram,Paid Social,Product Video,389,268,13,305.31,1459.01
+2026-03-01,Product Launch,Google,CPC,Landing Page,247,68,9,396.6,347.95
+2026-03-02,Brand Awareness,Google,CPC,Blog Article,394,121,5,256.94,338.74
+2026-03-03,Lead Generation,Instagram,Paid Social,Social Post,159,30,0,439.13,0.0
+2026-03-04,Seasonal Promotion,Email,Email,Product Video,888,623,36,294.74,3927.45
+2026-03-05,Seasonal Promotion,YouTube,Video,Email Newsletter,821,324,44,50.72,2565.84
+2026-03-06,Seasonal Promotion,Google,CPC,Blog Article,709,209,18,289.55,1169.5
+2026-03-07,Lead Generation,Instagram,Paid Social,Social Post,592,289,11,46.86,1327.96
+2026-03-08,Brand Awareness,Facebook,Paid Social,Product Video,94,26,5,171.86,396.24
+2026-03-09,Lead Generation,Google,CPC,Social Post,831,431,8,52.32,945.55
+2026-03-10,Brand Awareness,Facebook,Paid Social,Blog Article,515,166,12,433.6,1279.23
+2026-03-11,Lead Generation,YouTube,Video,Social Post,370,238,10,53.55,1779.77
+2026-03-12,Product Launch,YouTube,Video,Landing Page,482,242,11,318.87,1222.5
+2026-03-13,Seasonal Promotion,Google,CPC,Social Post,833,202,10,78.55,379.78
+2026-03-14,Product Launch,Facebook,Paid Social,Email Newsletter,219,119,6,39.94,754.06
+2026-03-15,Seasonal Promotion,Instagram,Paid Social,Social Post,536,168,10,290.06,524.6
+2026-03-16,Product Launch,Instagram,Paid Social,Landing Page,295,61,2,311.84,104.79
+2026-03-17,Seasonal Promotion,Google,CPC,Product Video,664,142,7,367.21,1111.94
+2026-03-18,Brand Awareness,Facebook,Paid Social,Landing Page,811,206,12,412.26,1528.92
+2026-03-19,Lead Generation,Facebook,Paid Social,Product Video,477,133,8,250.31,894.0
+2026-03-20,Brand Awareness,Google,CPC,Email Newsletter,885,247,26,244.7,4609.77
+2026-03-21,Product Launch,Facebook,Paid Social,Email Newsletter,853,474,40,205.44,1458.99
+2026-03-22,Brand Awareness,Google,CPC,Landing Page,835,226,26,338.28,3868.38
+2026-03-23,Seasonal Promotion,Instagram,Paid Social,Social Post,264,99,12,358.23,2105.53
+2026-03-24,Seasonal Promotion,Google,CPC,Product Video,351,68,6,280.54,466.99
+2026-03-25,Seasonal Promotion,Email,Email,Blog Article,199,132,5,231.55,485.77
+2026-03-26,Brand Awareness,Facebook,Paid Social,Product Video,125,80,5,307.94,796.21
+2026-03-27,Product Launch,Email,Email,Blog Article,429,88,8,172.02,1161.04
+2026-03-28,Product Launch,Google,CPC,Social Post,513,298,29,319.74,2713.81
+2026-03-29,Brand Awareness,Facebook,Paid Social,Landing Page,550,107,9,76.29,322.16
+2026-03-30,Seasonal Promotion,Email,Email,Social Post,487,128,5,335.08,217.08
+2026-03-31,Brand Awareness,Instagram,Paid Social,Product Video,393,169,6,110.82,266.38
+2026-01-01,Brand Awareness,Google,CPC,Social Post,84,29,1,417.0,149.51
+2026-01-02,Product Launch,Instagram,Paid Social,Landing Page,746,297,33,15.75,3489.09
+2026-01-03,Seasonal Promotion,Google,CPC,Blog Article,577,106,16,224.68,1421.28
+2026-01-04,Lead Generation,Instagram,Paid Social,Social Post,739,229,10,423.85,782.74
+2026-01-05,Lead Generation,Facebook,Paid Social,Social Post,401,89,2,93.49,250.44
+2026-01-06,Brand Awareness,Instagram,Paid Social,Product Video,498,193,15,364.51,2249.23
+2026-01-07,Lead Generation,Instagram,Paid Social,Social Post,419,106,15,154.6,568.9
+2026-01-08,Lead Generation,Instagram,Paid Social,Email Newsletter,439,257,11,121.44,1792.63
+2026-01-09,Brand Awareness,Google,CPC,Email Newsletter,843,358,20,298.6,2710.98
+2026-01-10,Product Launch,Google,CPC,Social Post,386,225,19,353.29,961.56
+2026-01-11,Brand Awareness,Google,CPC,Email Newsletter,751,466,15,302.46,1011.55
+2026-01-12,Seasonal Promotion,Facebook,Paid Social,Blog Article,603,178,7,407.78,485.35
+2026-01-13,Product Launch,Google,CPC,Blog Article,775,220,8,139.73,347.47
+2026-01-14,Brand Awareness,Facebook,Paid Social,Product Video,119,60,6,112.59,965.6
+2026-01-15,Brand Awareness,Instagram,Paid Social,Blog Article,111,66,2,288.88,86.09
+2026-01-16,Product Launch,YouTube,Video,Product Video,223,43,0,399.65,0.0
+2026-01-17,Seasonal Promotion,YouTube,Video,Landing Page,651,253,8,230.84,807.88
+2026-01-18,Product Launch,Facebook,Paid Social,Product Video,731,220,20,384.56,725.18
+2026-01-19,Product Launch,Google,CPC,Landing Page,140,98,5,95.29,638.6
+2026-01-20,Lead Generation,Google,CPC,Landing Page,533,336,16,30.72,1149.48
+2026-01-21,Seasonal Promotion,Instagram,Paid Social,Product Video,696,165,5,281.49,550.93
+2026-01-22,Brand Awareness,Facebook,Paid Social,Blog Article,205,92,4,40.24,385.65
+2026-01-23,Product Launch,Google,CPC,Email Newsletter,351,238,6,300.64,427.27
+2026-01-24,Brand Awareness,Google,CPC,Product Video,373,234,18,168.75,1249.85
+2026-01-25,Lead Generation,Google,CPC,Email Newsletter,433,131,15,351.59,610.25
+2026-01-26,Product Launch,YouTube,Video,Blog Article,551,249,7,251.59,1082.53
+2026-01-27,Lead Generation,Instagram,Paid Social,Email Newsletter,421,285,8,324.96,861.62
+2026-01-28,Seasonal Promotion,Instagram,Paid Social,Blog Article,661,314,26,388.66,1315.94
+2026-01-29,Lead Generation,Instagram,Paid Social,Social Post,267,95,4,194.6,202.62
+2026-01-30,Product Launch,YouTube,Video,Landing Page,247,116,4,56.63,703.58
+2026-01-31,Seasonal Promotion,Instagram,Paid Social,Blog Article,254,115,3,232.22,194.14
+2026-02-01,Lead Generation,Email,Email,Blog Article,318,106,6,322.16,995.74
+2026-02-02,Seasonal Promotion,Google,CPC,Email Newsletter,330,114,3,119.87,379.81
+2026-02-03,Seasonal Promotion,Instagram,Paid Social,Social Post,83,60,5,310.95,520.53
+2026-02-04,Brand Awareness,Email,Email,Blog Article,135,49,3,77.25,529.77
+2026-02-05,Product Launch,Google,CPC,Landing Page,88,34,1,246.94,139.8
+2026-02-06,Lead Generation,Google,CPC,Social Post,557,293,9,380.6,452.4
+2026-02-07,Product Launch,Google,CPC,Landing Page,310,58,7,279.3,1218.35
+2026-02-08,Seasonal Promotion,Email,Email,Social Post,606,219,8,175.74,442.4
+2026-02-09,Product Launch,Facebook,Paid Social,Social Post,446,155,4,224.19,558.02
+2026-02-10,Seasonal Promotion,Instagram,Paid Social,Product Video,465,160,4,441.02,245.02
+2026-02-11,Brand Awareness,Facebook,Paid Social,Landing Page,674,307,4,421.83,199.84
+2026-02-12,Seasonal Promotion,Instagram,Paid Social,Email Newsletter,477,273,7,150.64,1256.38
+2026-02-13,Product Launch,Google,CPC,Blog Article,185,126,6,297.95,711.87
+2026-02-14,Lead Generation,Email,Email,Email Newsletter,820,590,55,286.34,7178.18
+2026-02-15,Brand Awareness,Facebook,Paid Social,Email Newsletter,466,244,20,321.87,703.69
+2026-02-16,Product Launch,Google,CPC,Email Newsletter,746,472,7,183.82,992.11
+2026-02-17,Product Launch,YouTube,Video,Email Newsletter,804,355,29,417.07,2681.8
+2026-02-18,Brand Awareness,YouTube,Video,Product Video,324,150,13,363.07,773.94
+2026-02-19,Brand Awareness,Email,Email,Product Video,536,147,14,239.21,947.7
+2026-02-20,Brand Awareness,Google,CPC,Social Post,186,115,12,85.68,1284.69
+2026-02-21,Seasonal Promotion,Instagram,Paid Social,Email Newsletter,164,43,5,302.28,201.25
+2026-02-22,Lead Generation,YouTube,Video,Blog Article,401,283,32,365.88,4144.05
+2026-02-23,Brand Awareness,Facebook,Paid Social,Email Newsletter,348,241,22,177.37,1719.65
+2026-02-24,Product Launch,Facebook,Paid Social,Social Post,438,182,19,210.94,1525.58
+2026-02-25,Brand Awareness,Google,CPC,Landing Page,264,60,0,146.38,0.0
+2026-02-26,Seasonal Promotion,YouTube,Video,Blog Article,312,204,5,382.48,578.8
+2026-02-27,Product Launch,Google,CPC,Product Video,683,374,12,18.42,1856.18
+2026-02-28,Lead Generation,Facebook,Paid Social,Blog Article,629,426,3,196.41,399.05
+2026-03-01,Seasonal Promotion,Facebook,Paid Social,Email Newsletter,815,166,7,162.96,740.0
+2026-03-02,Product Launch,Email,Email,Product Video,823,213,13,249.56,658.11
+2026-03-03,Seasonal Promotion,YouTube,Video,Social Post,823,515,49,153.29,8019.88
+2026-03-04,Brand Awareness,Google,CPC,Product Video,682,155,11,302.51,1777.5
+2026-03-05,Seasonal Promotion,Instagram,Paid Social,Social Post,254,52,0,267.22,0.0
+2026-03-06,Seasonal Promotion,Google,CPC,Product Video,172,42,2,15.2,337.08
+2026-03-07,Lead Generation,Google,CPC,Landing Page,639,332,25,320.22,2935.55
+2026-03-08,Product Launch,Facebook,Paid Social,Product Video,892,333,5,16.2,584.64
+2026-03-09,Product Launch,Instagram,Paid Social,Product Video,540,299,1,318.83,151.42
+2026-03-10,Seasonal Promotion,Instagram,Paid Social,Email Newsletter,758,439,42,42.52,3669.22
+2026-03-11,Seasonal Promotion,Instagram,Paid Social,Social Post,705,254,13,123.46,2002.29
+2026-03-12,Seasonal Promotion,Google,CPC,Product Video,661,226,2,161.88,160.95
+2026-03-13,Product Launch,Email,Email,Social Post,118,46,2,358.74,354.83
+2026-03-14,Lead Generation,YouTube,Video,Product Video,421,145,13,178.51,2178.02
+2026-03-15,Seasonal Promotion,Email,Email,Blog Article,872,188,6,199.59,621.62
+2026-03-16,Seasonal Promotion,Facebook,Paid Social,Email Newsletter,561,312,31,169.06,1929.57
+2026-03-17,Brand Awareness,Google,CPC,Blog Article,690,299,11,307.02,1731.47
+2026-03-18,Seasonal Promotion,Facebook,Paid Social,Social Post,574,161,21,232.07,1118.02
+2026-03-19,Brand Awareness,Facebook,Paid Social,Blog Article,698,445,15,304.59,2133.41
+2026-03-20,Product Launch,Facebook,Paid Social,Landing Page,792,247,18,253.86,2898.43
+2026-03-21,Lead Generation,Instagram,Paid Social,Blog Article,496,122,7,26.56,740.86
+2026-03-22,Seasonal Promotion,Instagram,Paid Social,Social Post,284,181,9,438.81,859.69
+2026-03-23,Seasonal Promotion,Email,Email,Email Newsletter,511,154,8,16.32,553.64
+2026-03-24,Product Launch,Google,CPC,Product Video,233,91,9,18.31,561.3
+2026-03-25,Lead Generation,YouTube,Video,Landing Page,575,392,20,350.83,3529.53
+2026-03-26,Lead Generation,Google,CPC,Social Post,115,73,5,171.33,775.64
+2026-03-27,Product Launch,Google,CPC,Product Video,483,233,19,310.92,2001.99
+2026-03-28,Brand Awareness,Instagram,Paid Social,Email Newsletter,814,508,32,48.55,2135.95
+2026-03-29,Seasonal Promotion,Email,Email,Product Video,436,196,18,23.51,920.68
+2026-03-30,Product Launch,Google,CPC,Email Newsletter,810,393,15,21.51,2007.92
+2026-03-31,Lead Generation,Instagram,Paid Social,Social Post,97,60,4,291.39,488.87
+2026-01-01,Lead Generation,Google,CPC,Blog Article,511,350,25,296.31,2472.1
+2026-01-02,Seasonal Promotion,Google,CPC,Landing Page,405,270,32,81.48,3467.64
+2026-01-03,Brand Awareness,Instagram,Paid Social,Product Video,186,112,10,131.14,1084.82
+2026-01-04,Brand Awareness,Google,CPC,Blog Article,186,86,8,220.1,376.93
+2026-01-05,Product Launch,Google,CPC,Email Newsletter,875,246,11,283.21,1159.68
+2026-01-06,Brand Awareness,Google,CPC,Email Newsletter,723,296,11,287.48,836.15
+2026-01-07,Lead Generation,Facebook,Paid Social,Product Video,512,156,21,198.14,1660.69
+2026-01-08,Lead Generation,Facebook,Paid Social,Blog Article,891,458,24,51.46,1003.46
+2026-01-09,Seasonal Promotion,Google,CPC,Landing Page,644,391,12,354.4,1337.14
+2026-01-10,Lead Generation,Google,CPC,Social Post,404,209,24,22.04,3293.43
+2026-01-11,Seasonal Promotion,Google,CPC,Social Post,158,45,2,117.58,236.25
+2026-01-12,Product Launch,Email,Email,Email Newsletter,764,302,6,203.69,381.37
+2026-01-13,Brand Awareness,YouTube,Video,Social Post,294,179,11,291.29,590.19
+2026-01-14,Brand Awareness,Google,CPC,Product Video,894,468,18,428.29,1775.07
+2026-01-15,Lead Generation,YouTube,Video,Social Post,344,191,18,174.18,766.34
+2026-01-16,Product Launch,Google,CPC,Email Newsletter,585,350,24,253.98,3563.84
+2026-01-17,Brand Awareness,Google,CPC,Landing Page,479,131,3,273.62,519.13
+2026-01-18,Lead Generation,YouTube,Video,Email Newsletter,694,132,12,203.64,2094.13
+2026-01-19,Brand Awareness,Instagram,Paid Social,Blog Article,648,360,6,326.93,346.65
+2026-01-20,Seasonal Promotion,Facebook,Paid Social,Blog Article,645,386,33,417.52,3420.4
+2026-01-21,Lead Generation,Google,CPC,Email Newsletter,635,403,27,257.03,3030.95
+2026-01-22,Brand Awareness,YouTube,Video,Blog Article,255,174,4,415.06,368.55
+2026-01-23,Lead Generation,Google,CPC,Social Post,197,71,6,98.54,757.21
+2026-01-24,Lead Generation,Facebook,Paid Social,Social Post,223,140,10,262.49,1096.04
+2026-01-25,Product Launch,Facebook,Paid Social,Landing Page,618,337,29,128.73,1380.27
+2026-01-26,Lead Generation,Email,Email,Social Post,420,191,11,312.5,1355.93
+2026-01-27,Seasonal Promotion,YouTube,Video,Blog Article,866,185,18,201.34,2723.84
+2026-01-28,Seasonal Promotion,Facebook,Paid Social,Social Post,266,116,5,332.97,726.23
+2026-01-29,Product Launch,Email,Email,Email Newsletter,761,186,14,427.85,2048.78
+2026-01-30,Product Launch,Google,CPC,Social Post,239,157,5,179.54,393.96
+2026-01-31,Product Launch,Instagram,Paid Social,Social Post,86,38,4,266.48,428.05
+2026-02-01,Lead Generation,Instagram,Paid Social,Email Newsletter,274,59,6,86.72,469.3
+2026-02-02,Brand Awareness,YouTube,Video,Email Newsletter,114,25,5,253.29,399.31
+2026-02-03,Seasonal Promotion,Instagram,Paid Social,Landing Page,763,461,53,330.3,5270.42
+2026-02-04,Seasonal Promotion,Email,Email,Blog Article,579,188,18,213.36,1877.66
+2026-02-05,Product Launch,Google,CPC,Product Video,655,469,40,143.31,1575.02
+2026-02-06,Seasonal Promotion,Google,CPC,Blog Article,733,447,22,427.76,2601.93
+2026-02-07,Brand Awareness,Facebook,Paid Social,Blog Article,695,162,9,376.51,1377.55
+2026-02-08,Lead Generation,Email,Email,Email Newsletter,540,339,33,352.73,1686.87
+2026-02-09,Seasonal Promotion,Facebook,Paid Social,Blog Article,575,376,42,76.88,5548.16
+2026-02-10,Brand Awareness,Google,CPC,Landing Page,556,265,22,376.22,2157.59
+2026-02-11,Lead Generation,Facebook,Paid Social,Social Post,224,115,5,348.45,187.74
+2026-02-12,Brand Awareness,Instagram,Paid Social,Blog Article,423,84,7,449.36,975.65
+2026-02-13,Product Launch,Instagram,Paid Social,Product Video,717,476,25,443.3,1810.44
+2026-02-14,Product Launch,Facebook,Paid Social,Product Video,792,451,30,358.5,1170.26
+2026-02-15,Product Launch,Email,Email,Social Post,713,327,25,199.78,1453.05
+2026-02-16,Brand Awareness,Facebook,Paid Social,Product Video,898,248,18,380.25,1895.85
+2026-02-17,Seasonal Promotion,YouTube,Video,Product Video,818,229,15,373.14,1907.7
+2026-02-18,Seasonal Promotion,Facebook,Paid Social,Product Video,500,306,19,146.49,1829.95
+2026-02-19,Product Launch,Instagram,Paid Social,Email Newsletter,202,73,7,338.7,737.05
+2026-02-20,Lead Generation,Facebook,Paid Social,Email Newsletter,569,179,24,335.92,1317.26
+2026-02-21,Product Launch,Google,CPC,Social Post,223,153,14,436.42,787.56
+2026-02-22,Lead Generation,Instagram,Paid Social,Blog Article,238,164,11,123.55,1333.24
+2026-02-23,Product Launch,Google,CPC,Landing Page,531,263,9,114.65,1536.06
+2026-02-24,Product Launch,Facebook,Paid Social,Landing Page,673,377,5,338.76,701.83
+2026-02-25,Product Launch,Google,CPC,Email Newsletter,371,259,4,202.07,303.62
+2026-02-26,Seasonal Promotion,Instagram,Paid Social,Email Newsletter,335,171,12,33.31,964.43
+2026-02-27,Seasonal Promotion,Instagram,Paid Social,Email Newsletter,350,78,5,68.06,700.36
+2026-02-28,Product Launch,Email,Email,Email Newsletter,184,113,7,322.39,300.54
+2026-03-01,Brand Awareness,Email,Email,Landing Page,495,210,12,330.19,1979.0
+2026-03-02,Brand Awareness,Google,CPC,Email Newsletter,167,91,5,346.63,392.51
+2026-03-03,Seasonal Promotion,Google,CPC,Landing Page,527,171,1,317.33,176.11
+2026-03-04,Lead Generation,Facebook,Paid Social,Blog Article,596,191,21,116.2,2245.33
+2026-03-05,Lead Generation,Facebook,Paid Social,Blog Article,719,171,19,389.69,3130.71
+2026-03-06,Brand Awareness,Google,CPC,Landing Page,701,269,4,120.24,644.64
+2026-03-07,Lead Generation,Facebook,Paid Social,Product Video,640,448,22,24.9,1102.13
+2026-03-08,Seasonal Promotion,Google,CPC,Product Video,643,281,6,309.72,230.59
+2026-03-09,Product Launch,Email,Email,Social Post,841,474,43,200.62,5352.49
+2026-03-10,Brand Awareness,Email,Email,Blog Article,282,150,11,143.61,675.52
+2026-03-11,Seasonal Promotion,Instagram,Paid Social,Email Newsletter,833,553,24,358.13,3362.93
+2026-03-12,Lead Generation,Facebook,Paid Social,Product Video,817,493,36,301.96,6110.63
+2026-03-13,Brand Awareness,Facebook,Paid Social,Landing Page,452,310,41,216.15,2685.23
+2026-03-14,Lead Generation,Facebook,Paid Social,Social Post,645,380,35,314.8,3946.74
+2026-03-15,Product Launch,Google,CPC,Landing Page,500,345,24,254.73,3923.78
+2026-03-16,Lead Generation,YouTube,Video,Landing Page,431,143,6,246.19,713.07
+2026-03-17,Seasonal Promotion,Facebook,Paid Social,Social Post,303,79,3,111.41,156.32
+2026-03-18,Product Launch,YouTube,Video,Product Video,407,207,18,93.65,2840.8
+2026-03-19,Lead Generation,Email,Email,Landing Page,366,217,19,364.23,777.94
+2026-03-20,Brand Awareness,Email,Email,Social Post,734,180,18,162.39,2937.32
+2026-03-21,Seasonal Promotion,Instagram,Paid Social,Landing Page,779,422,26,263.39,2858.17
+2026-03-22,Brand Awareness,Facebook,Paid Social,Blog Article,776,320,33,23.88,5109.33
+2026-03-23,Seasonal Promotion,Facebook,Paid Social,Blog Article,848,326,23,245.84,3683.71
+2026-03-24,Product Launch,YouTube,Video,Landing Page,438,210,28,157.82,3978.84
+2026-03-25,Product Launch,Facebook,Paid Social,Social Post,580,356,29,125.25,1576.02
+2026-03-26,Brand Awareness,Facebook,Paid Social,Social Post,390,137,9,126.48,1536.36
+2026-03-27,Product Launch,Google,CPC,Blog Article,419,206,6,111.5,510.31
+2026-03-28,Lead Generation,YouTube,Video,Landing Page,316,123,9,394.27,741.95
+2026-03-29,Product Launch,YouTube,Video,Landing Page,338,76,3,342.55,390.93
+2026-03-30,Seasonal Promotion,Instagram,Paid Social,Blog Article,602,210,26,271.83,4179.03
+2026-03-31,Seasonal Promotion,Instagram,Paid Social,Email Newsletter,533,164,12,33.74,1839.95
+2026-01-01,Seasonal Promotion,Google,CPC,Email Newsletter,512,212,15,305.21,1857.45
+2026-01-02,Brand Awareness,Email,Email,Product Video,221,135,7,172.38,636.36
+2026-01-03,Seasonal Promotion,Facebook,Paid Social,Blog Article,695,370,19,172.93,1885.36
+2026-01-04,Product Launch,Instagram,Paid Social,Email Newsletter,818,390,24,152.12,2072.94
+2026-01-05,Brand Awareness,Google,CPC,Blog Article,874,271,8,439.08,1186.0
+2026-01-06,Lead Generation,YouTube,Video,Email Newsletter,786,526,32,142.22,4447.5
+2026-01-07,Seasonal Promotion,Google,CPC,Blog Article,424,105,0,315.44,0.0
+2026-01-08,Seasonal Promotion,Google,CPC,Product Video,268,157,2,409.05,324.13
+2026-01-09,Product Launch,Google,CPC,Product Video,706,401,21,375.02,2526.68
+2026-01-10,Brand Awareness,Google,CPC,Blog Article,804,461,36,365.0,6253.64
+2026-01-11,Product Launch,Instagram,Paid Social,Landing Page,732,409,37,391.1,1648.96
+2026-01-12,Product Launch,Facebook,Paid Social,Product Video,850,383,12,192.54,624.08
+2026-01-13,Product Launch,Instagram,Paid Social,Landing Page,328,167,1,87.02,49.2
+2026-01-14,Seasonal Promotion,Email,Email,Product Video,178,96,1,85.7,108.72
+2026-01-15,Lead Generation,Instagram,Paid Social,Social Post,877,450,45,82.84,2172.42
+2026-01-16,Brand Awareness,YouTube,Video,Social Post,388,179,14,297.36,645.66
+2026-01-17,Brand Awareness,Facebook,Paid Social,Blog Article,356,120,11,339.98,483.5
+2026-01-18,Brand Awareness,YouTube,Video,Landing Page,124,78,7,205.9,1013.49
+2026-01-19,Seasonal Promotion,Email,Email,Blog Article,173,38,3,372.43,306.45
+2026-01-20,Lead Generation,Google,CPC,Social Post,482,152,9,354.52,628.32
+2026-01-21,Seasonal Promotion,Google,CPC,Landing Page,735,223,11,132.2,1279.22
+2026-01-22,Brand Awareness,Email,Email,Landing Page,525,176,2,259.13,268.28
+2026-01-23,Product Launch,Google,CPC,Blog Article,344,121,10,42.2,861.87
+2026-01-24,Product Launch,Google,CPC,Landing Page,183,73,1,277.87,107.75
+2026-01-25,Seasonal Promotion,Google,CPC,Social Post,708,495,59,378.16,5155.8
+2026-01-26,Product Launch,Google,CPC,Email Newsletter,532,236,25,396.12,3538.3
+2026-01-27,Brand Awareness,Instagram,Paid Social,Landing Page,444,310,34,266.24,2470.58
+2026-01-28,Lead Generation,Email,Email,Landing Page,88,27,2,258.98,120.99
+2026-01-29,Lead Generation,Google,CPC,Product Video,193,36,2,167.86,167.12
+2026-01-30,Product Launch,Facebook,Paid Social,Landing Page,785,205,11,34.24,1708.82
+2026-01-31,Lead Generation,YouTube,Video,Email Newsletter,840,339,13,30.42,915.89
+2026-02-01,Lead Generation,Facebook,Paid Social,Landing Page,496,148,8,156.9,507.02
+2026-02-02,Lead Generation,Instagram,Paid Social,Landing Page,134,28,4,38.32,382.66
+2026-02-03,Seasonal Promotion,Google,CPC,Landing Page,200,86,2,416.39,128.12
+2026-02-04,Lead Generation,Google,CPC,Social Post,881,578,27,416.64,1617.19
+2026-02-05,Product Launch,Email,Email,Landing Page,597,370,11,71.04,1916.33
+2026-02-06,Lead Generation,Google,CPC,Blog Article,178,61,3,297.21,188.72
+2026-02-07,Lead Generation,Facebook,Paid Social,Product Video,517,186,4,322.17,237.6
+2026-02-08,Lead Generation,Facebook,Paid Social,Product Video,421,236,17,310.71,2661.87
+2026-02-09,Product Launch,Instagram,Paid Social,Landing Page,201,142,13,86.88,780.5
+2026-02-10,Lead Generation,Instagram,Paid Social,Landing Page,410,156,7,82.51,321.78
+2026-02-11,Seasonal Promotion,Email,Email,Blog Article,535,370,38,369.72,6520.77
+2026-02-12,Lead Generation,Email,Email,Blog Article,523,128,4,378.13,232.13
+2026-02-13,Seasonal Promotion,Google,CPC,Email Newsletter,806,203,5,383.76,547.99
+2026-02-14,Product Launch,Instagram,Paid Social,Product Video,432,254,22,134.11,1624.26
+2026-02-15,Brand Awareness,Google,CPC,Landing Page,310,60,4,315.22,455.05
+2026-02-16,Seasonal Promotion,Email,Email,Social Post,719,164,7,111.99,299.05
+2026-02-17,Product Launch,YouTube,Video,Email Newsletter,84,37,2,141.04,323.37
+2026-02-18,Lead Generation,Email,Email,Landing Page,708,439,30,31.92,1405.43
+2026-02-19,Product Launch,Google,CPC,Product Video,100,26,4,382.82,501.8
+2026-02-20,Product Launch,Instagram,Paid Social,Blog Article,843,279,25,393.72,1720.33
+2026-02-21,Seasonal Promotion,Email,Email,Social Post,165,32,0,317.3,0.0
+2026-02-22,Product Launch,Google,CPC,Social Post,304,119,8,219.55,991.02
+2026-02-23,Seasonal Promotion,YouTube,Video,Product Video,327,145,4,148.07,297.35
+2026-02-24,Lead Generation,YouTube,Video,Landing Page,218,70,8,202.32,546.96
+2026-02-25,Brand Awareness,Instagram,Paid Social,Blog Article,411,86,3,405.84,449.46
+2026-02-26,Brand Awareness,Google,CPC,Email Newsletter,827,418,21,40.88,2949.59
+2026-02-27,Lead Generation,Google,CPC,Product Video,278,125,5,366.21,785.55
+2026-02-28,Product Launch,Google,CPC,Landing Page,664,250,21,166.04,1576.65
+2026-03-01,Lead Generation,Instagram,Paid Social,Product Video,189,122,5,321.03,487.56
+2026-03-02,Product Launch,Google,CPC,Social Post,306,153,15,207.04,937.05
+2026-03-03,Seasonal Promotion,Google,CPC,Email Newsletter,434,185,15,273.02,2335.73
+2026-03-04,Seasonal Promotion,YouTube,Video,Product Video,239,147,2,110.28,262.67
+2026-03-05,Lead Generation,Instagram,Paid Social,Product Video,485,287,12,391.55,2111.64
+2026-03-06,Seasonal Promotion,Email,Email,Product Video,887,260,12,406.95,1587.06
+2026-03-07,Brand Awareness,Facebook,Paid Social,Social Post,304,117,8,53.86,1264.65
+2026-03-08,Lead Generation,Google,CPC,Product Video,883,250,7,186.01,338.21
+2026-03-09,Lead Generation,Google,CPC,Email Newsletter,144,67,4,388.02,224.0
+2026-03-10,Product Launch,Facebook,Paid Social,Blog Article,806,249,20,230.57,2654.3
+2026-03-11,Product Launch,Email,Email,Blog Article,326,96,9,306.91,1199.58
+2026-03-12,Brand Awareness,Facebook,Paid Social,Product Video,715,317,23,323.78,3846.66
+2026-03-13,Brand Awareness,YouTube,Video,Product Video,676,150,9,271.73,551.78
+2026-03-14,Product Launch,Instagram,Paid Social,Product Video,358,226,13,259.85,1516.25
+2026-03-15,Product Launch,Google,CPC,Product Video,571,206,12,447.44,1763.36
+2026-03-16,Brand Awareness,Facebook,Paid Social,Product Video,789,449,32,143.95,5506.63
+2026-03-17,Product Launch,Facebook,Paid Social,Social Post,378,151,12,433.62,1888.85
+2026-03-18,Lead Generation,Email,Email,Blog Article,384,193,12,339.63,767.94
+2026-03-19,Product Launch,Google,CPC,Blog Article,331,211,18,371.59,2751.74
+2026-03-20,Seasonal Promotion,Facebook,Paid Social,Email Newsletter,722,326,8,241.36,372.71
+2026-03-21,Brand Awareness,Facebook,Paid Social,Email Newsletter,614,314,3,167.84,471.57
+2026-03-22,Lead Generation,Email,Email,Product Video,461,227,19,253.33,2297.44
+2026-03-23,Seasonal Promotion,Facebook,Paid Social,Landing Page,118,25,2,319.58,122.48
+2026-03-24,Lead Generation,Email,Email,Product Video,312,76,11,372.86,1675.1
+2026-03-25,Lead Generation,Facebook,Paid Social,Blog Article,664,327,29,141.35,2752.27
+2026-03-26,Lead Generation,YouTube,Video,Product Video,209,73,9,64.78,1126.34
+2026-03-27,Brand Awareness,Instagram,Paid Social,Landing Page,628,341,41,267.83,3987.89
+2026-03-28,Product Launch,Facebook,Paid Social,Blog Article,820,562,13,343.24,477.36
+2026-03-29,Brand Awareness,Google,CPC,Email Newsletter,389,176,9,113.48,348.26
+2026-03-30,Seasonal Promotion,Google,CPC,Product Video,669,463,9,266.35,1227.55
+2026-03-31,Product Launch,Instagram,Paid Social,Product Video,86,45,3,96.94,416.55
+2026-01-01,Lead Generation,Instagram,Paid Social,Email Newsletter,775,420,31,87.45,2388.37
+2026-01-02,Brand Awareness,Email,Email,Social Post,415,232,22,307.99,2718.48
+2026-01-03,Seasonal Promotion,Facebook,Paid Social,Blog Article,725,508,38,226.5,5321.2
+2026-01-04,Lead Generation,Instagram,Paid Social,Product Video,274,56,5,156.43,743.72
+2026-01-05,Brand Awareness,Instagram,Paid Social,Email Newsletter,662,287,7,54.08,373.68
+2026-01-06,Product Launch,Google,CPC,Social Post,555,232,13,243.44,2195.06
+2026-01-07,Lead Generation,Instagram,Paid Social,Blog Article,574,369,28,212.02,2937.63
+2026-01-08,Lead Generation,Email,Email,Product Video,500,138,1,124.38,88.32
+2026-01-09,Brand Awareness,YouTube,Video,Product Video,465,140,10,246.48,1730.19
+2026-01-10,Product Launch,YouTube,Video,Blog Article,766,471,24,167.89,3569.56
+2026-01-11,Lead Generation,Google,CPC,Product Video,848,431,30,178.94,4496.86
+2026-01-12,Brand Awareness,Google,CPC,Blog Article,119,61,6,272.64,1035.95
+2026-01-13,Lead Generation,Facebook,Paid Social,Product Video,701,167,7,226.63,400.7
+2026-01-14,Lead Generation,Instagram,Paid Social,Landing Page,734,145,3,126.27,271.7
+2026-01-15,Seasonal Promotion,YouTube,Video,Blog Article,655,280,10,325.92,1245.87
+2026-01-16,Product Launch,Email,Email,Blog Article,412,209,25,415.21,1850.03
+2026-01-17,Seasonal Promotion,YouTube,Video,Social Post,533,288,37,166.84,3399.44
+2026-01-18,Lead Generation,Email,Email,Landing Page,667,420,42,212.91,2930.79
+2026-01-19,Product Launch,Google,CPC,Blog Article,388,100,6,205.63,953.79
+2026-01-20,Seasonal Promotion,Facebook,Paid Social,Product Video,147,105,11,344.0,589.46
+2026-01-21,Product Launch,Email,Email,Product Video,116,32,2,125.15,101.67
+2026-01-22,Product Launch,Email,Email,Social Post,322,148,9,113.52,1542.79
+2026-01-23,Brand Awareness,Facebook,Paid Social,Blog Article,898,197,9,400.43,989.85
+2026-01-24,Brand Awareness,Google,CPC,Landing Page,450,129,3,62.11,187.06
+2026-01-25,Lead Generation,YouTube,Video,Email Newsletter,742,236,21,77.72,3185.33
+2026-01-26,Lead Generation,Google,CPC,Social Post,411,256,19,168.83,871.78
+2026-01-27,Product Launch,YouTube,Video,Blog Article,419,129,15,213.94,2603.05
+2026-01-28,Product Launch,Google,CPC,Email Newsletter,812,173,5,449.55,837.93
+2026-01-29,Lead Generation,Instagram,Paid Social,Product Video,887,375,9,300.47,1115.52
+2026-01-30,Product Launch,YouTube,Video,Product Video,471,172,8,287.11,1173.24
+2026-01-31,Product Launch,Google,CPC,Product Video,748,339,25,266.38,1127.23
+2026-02-01,Lead Generation,Email,Email,Landing Page,836,175,6,277.95,542.79
+2026-02-02,Seasonal Promotion,Instagram,Paid Social,Email Newsletter,391,100,2,416.45,231.76
+2026-02-03,Seasonal Promotion,Facebook,Paid Social,Email Newsletter,825,322,15,335.77,2048.16
+2026-02-04,Brand Awareness,Email,Email,Product Video,247,67,4,297.32,549.05
+2026-02-05,Product Launch,Google,CPC,Landing Page,379,77,12,202.0,2142.61
+2026-02-06,Seasonal Promotion,Google,CPC,Product Video,486,318,16,400.48,2339.16
+2026-02-07,Lead Generation,Instagram,Paid Social,Email Newsletter,205,45,3,118.55,232.35
+2026-02-08,Product Launch,Facebook,Paid Social,Landing Page,248,97,4,279.98,224.74
+2026-02-09,Product Launch,Facebook,Paid Social,Social Post,421,212,17,318.59,849.77
+2026-02-10,Brand Awareness,Facebook,Paid Social,Blog Article,727,299,21,289.7,1668.88
+2026-02-11,Product Launch,Facebook,Paid Social,Product Video,669,146,6,326.35,383.33
+2026-02-12,Product Launch,YouTube,Video,Social Post,231,79,3,394.01,329.46
+2026-02-13,Lead Generation,Google,CPC,Landing Page,348,213,21,223.94,3020.99
+2026-02-14,Seasonal Promotion,Email,Email,Email Newsletter,425,224,17,183.84,734.57
+2026-02-15,Product Launch,Facebook,Paid Social,Email Newsletter,713,204,8,405.48,1231.21
+2026-02-16,Seasonal Promotion,Instagram,Paid Social,Email Newsletter,602,383,26,24.8,3279.49
+2026-02-17,Brand Awareness,Google,CPC,Email Newsletter,669,146,3,447.39,225.28
+2026-02-18,Brand Awareness,Instagram,Paid Social,Landing Page,710,238,23,159.67,2270.42
+2026-02-19,Lead Generation,YouTube,Video,Email Newsletter,352,136,8,419.72,1012.07
+2026-02-20,Lead Generation,Instagram,Paid Social,Product Video,195,53,0,299.51,0.0
+2026-02-21,Brand Awareness,Google,CPC,Email Newsletter,393,124,2,126.45,225.69
+2026-02-22,Seasonal Promotion,Email,Email,Social Post,292,152,15,290.51,1420.27
+2026-02-23,Lead Generation,Facebook,Paid Social,Landing Page,352,92,4,308.49,641.39
+2026-02-24,Brand Awareness,Facebook,Paid Social,Blog Article,707,258,30,328.79,3293.85
+2026-02-25,Product Launch,Instagram,Paid Social,Blog Article,672,145,1,236.77,161.99
+2026-02-26,Brand Awareness,Instagram,Paid Social,Landing Page,654,179,7,407.71,938.22
+2026-02-27,Lead Generation,Google,CPC,Social Post,875,519,41,372.82,6549.25
+2026-02-28,Product Launch,Instagram,Paid Social,Landing Page,514,239,8,69.83,1161.92
+2026-03-01,Seasonal Promotion,Google,CPC,Product Video,122,82,1,150.74,145.68
+2026-03-02,Seasonal Promotion,Facebook,Paid Social,Landing Page,595,172,10,235.65,596.44
+2026-03-03,Product Launch,Google,CPC,Blog Article,197,128,3,75.07,424.96
+2026-03-04,Product Launch,Facebook,Paid Social,Social Post,640,299,15,428.54,2605.23
+2026-03-05,Seasonal Promotion,Google,CPC,Email Newsletter,595,172,14,423.82,1178.61
+2026-03-06,Brand Awareness,Instagram,Paid Social,Email Newsletter,532,276,24,449.98,980.01
+2026-03-07,Brand Awareness,Google,CPC,Landing Page,198,52,5,210.19,659.65
+2026-03-08,Lead Generation,Facebook,Paid Social,Product Video,90,48,4,231.85,249.2
+2026-03-09,Lead Generation,Facebook,Paid Social,Landing Page,633,239,23,218.48,3668.8
+2026-03-10,Product Launch,Facebook,Paid Social,Landing Page,93,35,1,270.7,55.86
+2026-03-11,Brand Awareness,Google,CPC,Email Newsletter,540,176,15,146.06,715.07
+2026-03-12,Brand Awareness,Facebook,Paid Social,Blog Article,799,457,28,363.06,2684.14
+2026-03-13,Seasonal Promotion,Google,CPC,Landing Page,207,140,8,233.93,815.61
+2026-03-14,Product Launch,Instagram,Paid Social,Product Video,614,422,22,447.48,935.58
+2026-03-15,Product Launch,Instagram,Paid Social,Blog Article,220,113,17,417.31,1120.91
+2026-03-16,Seasonal Promotion,Instagram,Paid Social,Product Video,293,83,0,94.15,0.0
+2026-03-17,Lead Generation,Google,CPC,Landing Page,791,476,22,198.64,3243.91
+2026-03-18,Product Launch,Facebook,Paid Social,Landing Page,491,138,12,342.6,1039.94
+2026-03-19,Product Launch,Facebook,Paid Social,Product Video,706,148,3,112.21,267.97
+2026-03-20,Seasonal Promotion,Google,CPC,Landing Page,608,369,27,421.69,3788.59
+2026-03-21,Seasonal Promotion,Instagram,Paid Social,Social Post,249,132,11,354.79,1844.5
+2026-03-22,Brand Awareness,YouTube,Video,Email Newsletter,846,569,10,92.63,778.03
+2026-03-23,Lead Generation,Facebook,Paid Social,Social Post,476,88,0,297.99,0.0
+2026-03-24,Seasonal Promotion,YouTube,Video,Landing Page,127,81,5,325.95,540.35
+2026-03-25,Product Launch,Google,CPC,Email Newsletter,94,45,4,294.4,390.5
+2026-03-26,Brand Awareness,Google,CPC,Landing Page,753,407,34,210.55,2563.74
+2026-03-27,Brand Awareness,Email,Email,Landing Page,646,363,29,114.09,2704.11
+2026-03-28,Seasonal Promotion,Email,Email,Blog Article,155,57,0,381.72,0.0
+2026-03-29,Lead Generation,Facebook,Paid Social,Product Video,175,55,3,108.77,199.0
+2026-03-30,Seasonal Promotion,Google,CPC,Landing Page,385,205,21,220.64,3354.12
+2026-03-31,Seasonal Promotion,Instagram,Paid Social,Social Post,149,92,7,93.4,689.05
+2026-01-01,Lead Generation,YouTube,Video,Product Video,483,154,12,294.83,2019.17
+2026-01-02,Brand Awareness,Facebook,Paid Social,Product Video,400,122,6,49.96,421.16
+2026-01-03,Brand Awareness,YouTube,Video,Landing Page,364,204,17,311.86,605.96
+2026-01-04,Brand Awareness,Google,CPC,Landing Page,291,163,12,238.1,989.65
+2026-01-05,Brand Awareness,Google,CPC,Product Video,877,419,42,81.36,5816.76
+2026-01-06,Product Launch,Google,CPC,Email Newsletter,617,165,5,178.3,516.7
+2026-01-07,Seasonal Promotion,Facebook,Paid Social,Social Post,272,129,14,155.41,1611.45
+2026-01-08,Product Launch,Google,CPC,Landing Page,527,218,23,101.83,1076.92
+2026-01-09,Product Launch,Facebook,Paid Social,Landing Page,147,76,8,193.09,375.69
+2026-01-10,Product Launch,Facebook,Paid Social,Email Newsletter,576,183,6,339.57,1027.92
+2026-01-11,Seasonal Promotion,Facebook,Paid Social,Blog Article,118,44,4,310.49,670.0
+2026-01-12,Product Launch,Instagram,Paid Social,Blog Article,284,144,7,441.01,527.77
+2026-01-13,Lead Generation,Facebook,Paid Social,Blog Article,280,142,13,158.24,567.38
+2026-01-14,Brand Awareness,Facebook,Paid Social,Landing Page,493,294,27,355.6,2377.41
+2026-01-15,Lead Generation,Instagram,Paid Social,Email Newsletter,720,294,21,335.96,3512.02
+2026-01-16,Lead Generation,YouTube,Video,Email Newsletter,208,60,6,408.72,483.01
+2026-01-17,Seasonal Promotion,Email,Email,Email Newsletter,833,207,13,360.53,1505.12
+2026-01-18,Brand Awareness,Facebook,Paid Social,Product Video,305,217,21,349.39,2513.33
+2026-01-19,Seasonal Promotion,YouTube,Video,Landing Page,450,148,8,160.62,1125.3
+2026-01-20,Seasonal Promotion,YouTube,Video,Social Post,440,102,2,357.35,222.44
+2026-01-21,Seasonal Promotion,Facebook,Paid Social,Landing Page,551,196,7,404.29,382.4
+2026-01-22,Seasonal Promotion,Facebook,Paid Social,Blog Article,237,97,4,60.01,525.85
+2026-01-23,Brand Awareness,Google,CPC,Landing Page,219,126,11,429.62,903.81
+2026-01-24,Brand Awareness,Instagram,Paid Social,Blog Article,655,188,6,318.22,572.46
+2026-01-25,Lead Generation,YouTube,Video,Product Video,501,128,8,94.08,388.97
+2026-01-26,Lead Generation,Instagram,Paid Social,Social Post,271,133,13,30.2,724.22
+2026-01-27,Brand Awareness,Google,CPC,Landing Page,604,205,7,146.01,828.8
+2026-01-28,Seasonal Promotion,YouTube,Video,Blog Article,318,145,15,341.89,2205.34
+2026-01-29,Brand Awareness,Instagram,Paid Social,Landing Page,458,255,19,375.42,1315.74
+2026-01-30,Seasonal Promotion,Google,CPC,Social Post,363,115,7,300.57,765.92
+2026-01-31,Lead Generation,Google,CPC,Product Video,104,60,2,143.36,97.58
+2026-02-01,Seasonal Promotion,Google,CPC,Social Post,877,204,8,303.62,785.84
+2026-02-02,Product Launch,Instagram,Paid Social,Social Post,556,173,20,447.5,1610.34
+2026-02-03,Brand Awareness,YouTube,Video,Landing Page,361,204,16,104.45,1907.82
+2026-02-04,Lead Generation,Email,Email,Blog Article,650,237,11,411.49,593.62
+2026-02-05,Lead Generation,Instagram,Paid Social,Landing Page,201,137,10,144.53,903.2
+2026-02-06,Product Launch,Facebook,Paid Social,Social Post,534,220,18,70.78,910.55
+2026-02-07,Seasonal Promotion,Facebook,Paid Social,Product Video,574,145,8,317.5,312.78
+2026-02-08,Lead Generation,Facebook,Paid Social,Blog Article,802,151,11,58.6,1557.68
+2026-02-09,Product Launch,Instagram,Paid Social,Landing Page,493,248,13,354.15,1921.95
+2026-02-10,Brand Awareness,Google,CPC,Email Newsletter,697,312,3,289.8,485.35
+2026-02-11,Brand Awareness,Google,CPC,Landing Page,538,282,31,59.82,1744.62
+2026-02-12,Brand Awareness,Instagram,Paid Social,Product Video,322,218,20,326.87,2622.74
+2026-02-13,Lead Generation,Google,CPC,Social Post,297,87,8,382.84,620.37
+2026-02-14,Product Launch,Instagram,Paid Social,Blog Article,662,142,12,379.75,1936.5
+2026-02-15,Product Launch,Google,CPC,Product Video,689,174,9,36.52,519.58
+2026-02-16,Seasonal Promotion,Google,CPC,Blog Article,442,148,18,261.49,1704.0
+2026-02-17,Lead Generation,YouTube,Video,Email Newsletter,262,73,4,361.69,164.37
+2026-02-18,Seasonal Promotion,Instagram,Paid Social,Email Newsletter,222,57,4,289.32,162.07
+2026-02-19,Lead Generation,Google,CPC,Social Post,724,352,30,119.88,1747.87
+2026-02-20,Seasonal Promotion,Instagram,Paid Social,Social Post,154,84,1,407.16,52.1
+2026-02-21,Product Launch,Google,CPC,Social Post,715,269,17,93.27,2198.06
+2026-02-22,Product Launch,Facebook,Paid Social,Blog Article,453,159,21,384.34,1716.56
+2026-02-23,Seasonal Promotion,Google,CPC,Social Post,812,345,33,135.79,1724.88
+2026-02-24,Lead Generation,Instagram,Paid Social,Landing Page,445,221,18,120.41,2522.25
+2026-02-25,Product Launch,Email,Email,Landing Page,862,224,25,320.33,2009.82
+2026-02-26,Product Launch,Google,CPC,Landing Page,247,83,6,421.39,648.31
+2026-02-27,Product Launch,Email,Email,Social Post,312,163,16,92.99,1034.6
+2026-02-28,Product Launch,YouTube,Video,Blog Article,808,172,4,254.85,472.36
+2026-03-01,Seasonal Promotion,Facebook,Paid Social,Email Newsletter,688,492,18,155.53,2622.13
+2026-03-02,Product Launch,Facebook,Paid Social,Email Newsletter,128,65,6,221.7,442.27
+2026-03-03,Product Launch,Facebook,Paid Social,Product Video,295,187,6,119.39,675.09
+2026-03-04,Lead Generation,YouTube,Video,Product Video,178,71,10,80.11,1239.94
+2026-03-05,Product Launch,Email,Email,Blog Article,709,315,28,102.63,1207.58
+2026-03-06,Seasonal Promotion,Facebook,Paid Social,Blog Article,343,215,13,45.25,1717.7
+2026-03-07,Product Launch,Facebook,Paid Social,Blog Article,202,124,2,341.04,246.36
+2026-03-08,Product Launch,Facebook,Paid Social,Email Newsletter,190,38,2,221.25,192.95
+2026-03-09,Lead Generation,Facebook,Paid Social,Blog Article,236,145,11,169.28,1724.34
+2026-03-10,Brand Awareness,Instagram,Paid Social,Product Video,103,62,3,266.18,359.55
+2026-03-11,Seasonal Promotion,Facebook,Paid Social,Product Video,701,277,17,444.28,1237.59
+2026-03-12,Lead Generation,Google,CPC,Blog Article,793,335,14,402.65,1389.64
+2026-03-13,Seasonal Promotion,Instagram,Paid Social,Landing Page,172,41,0,220.71,0.0
+2026-03-14,Product Launch,Facebook,Paid Social,Blog Article,326,80,0,317.93,0.0
+2026-03-15,Product Launch,Instagram,Paid Social,Social Post,158,113,12,61.92,1674.09
+2026-03-16,Brand Awareness,YouTube,Video,Email Newsletter,450,229,18,80.06,2798.42
+2026-03-17,Seasonal Promotion,Google,CPC,Blog Article,394,131,1,261.32,93.18
+2026-03-18,Product Launch,Instagram,Paid Social,Product Video,836,417,52,354.85,8058.44
+2026-03-19,Lead Generation,Google,CPC,Blog Article,592,318,9,120.79,336.47
+2026-03-20,Brand Awareness,Email,Email,Landing Page,673,384,33,137.56,4146.33
+2026-03-21,Lead Generation,Facebook,Paid Social,Blog Article,677,252,10,375.2,858.95
+2026-03-22,Lead Generation,Instagram,Paid Social,Landing Page,364,142,5,91.09,741.78
+2026-03-23,Lead Generation,Facebook,Paid Social,Social Post,108,29,2,173.12,286.1
+2026-03-24,Product Launch,Email,Email,Product Video,356,88,2,37.85,88.71
+2026-03-25,Lead Generation,Google,CPC,Landing Page,765,362,37,182.61,6292.15
+2026-03-26,Lead Generation,YouTube,Video,Blog Article,781,410,22,299.5,3319.08
+2026-03-27,Seasonal Promotion,Facebook,Paid Social,Social Post,501,122,9,105.64,704.51
+2026-03-28,Product Launch,Email,Email,Email Newsletter,754,210,17,26.4,2971.06
+2026-03-29,Brand Awareness,Google,CPC,Email Newsletter,498,156,16,187.79,2087.6
+2026-03-30,Product Launch,YouTube,Video,Social Post,465,195,12,24.92,778.08
+2026-03-31,Product Launch,Email,Email,Blog Article,205,68,3,146.86,308.11
+2026-01-01,Lead Generation,Google,CPC,Social Post,126,81,2,66.54,215.09
+2026-01-02,Brand Awareness,Facebook,Paid Social,Product Video,272,190,16,86.34,985.64
+2026-01-03,Brand Awareness,Instagram,Paid Social,Product Video,607,140,4,137.74,707.48
+2026-01-04,Brand Awareness,Google,CPC,Blog Article,370,142,12,378.13,437.32
+2026-01-05,Lead Generation,Facebook,Paid Social,Social Post,200,94,3,197.83,275.41
+2026-01-06,Brand Awareness,YouTube,Video,Blog Article,519,347,27,229.7,2471.3
+2026-01-07,Brand Awareness,Email,Email,Blog Article,806,398,29,256.21,3822.58
+2026-01-08,Lead Generation,Instagram,Paid Social,Product Video,255,126,7,253.31,427.38
+2026-01-09,Lead Generation,Email,Email,Landing Page,674,366,32,104.94,1632.22
+2026-01-10,Seasonal Promotion,Instagram,Paid Social,Product Video,273,66,1,446.43,57.8
+2026-01-11,Seasonal Promotion,Facebook,Paid Social,Social Post,213,65,4,346.27,147.54
+2026-01-12,Lead Generation,Facebook,Paid Social,Blog Article,282,158,2,318.08,83.54
+2026-01-13,Brand Awareness,YouTube,Video,Product Video,593,179,6,237.1,760.65
+2026-01-14,Brand Awareness,Facebook,Paid Social,Blog Article,430,259,12,403.42,805.43
+2026-01-15,Lead Generation,Instagram,Paid Social,Social Post,579,410,19,150.3,675.25
+2026-01-16,Seasonal Promotion,YouTube,Video,Product Video,276,195,20,435.73,2346.7
+2026-01-17,Seasonal Promotion,YouTube,Video,Email Newsletter,564,301,4,126.7,392.28
+2026-01-18,Seasonal Promotion,Google,CPC,Social Post,501,268,26,435.35,4267.92
+2026-01-19,Seasonal Promotion,Instagram,Paid Social,Product Video,86,24,0,264.52,0.0
+2026-01-20,Lead Generation,Google,CPC,Landing Page,717,197,7,159.61,1016.77
+2026-01-21,Brand Awareness,Google,CPC,Blog Article,794,477,68,43.91,7408.3
+2026-01-22,Brand Awareness,Google,CPC,Social Post,449,191,8,180.37,411.15
+2026-01-23,Brand Awareness,Email,Email,Email Newsletter,251,61,0,40.69,0.0
+2026-01-24,Brand Awareness,Email,Email,Email Newsletter,759,458,42,335.36,6366.85
+2026-01-25,Product Launch,Instagram,Paid Social,Product Video,311,126,1,25.37,78.53
+2026-01-26,Brand Awareness,YouTube,Video,Landing Page,390,121,5,308.14,634.99
+2026-01-27,Lead Generation,Google,CPC,Landing Page,646,353,52,338.05,7799.72
+2026-01-28,Brand Awareness,Email,Email,Blog Article,292,124,1,301.67,97.56
+2026-01-29,Lead Generation,Google,CPC,Social Post,876,628,43,61.08,1910.46
+2026-01-30,Product Launch,YouTube,Video,Blog Article,193,76,4,113.0,410.42
+2026-01-31,Brand Awareness,Facebook,Paid Social,Email Newsletter,464,206,7,65.55,445.6
+2026-02-01,Brand Awareness,Email,Email,Product Video,272,157,5,145.13,813.68
+2026-02-02,Lead Generation,Facebook,Paid Social,Product Video,302,117,18,244.06,1809.06
+2026-02-03,Seasonal Promotion,Facebook,Paid Social,Blog Article,878,387,19,432.98,1865.42
+2026-02-04,Seasonal Promotion,Facebook,Paid Social,Email Newsletter,563,253,10,157.07,521.15
+2026-02-05,Lead Generation,Email,Email,Product Video,166,66,6,143.22,1034.98
+2026-02-06,Brand Awareness,Google,CPC,Social Post,420,169,11,247.55,710.38
+2026-02-07,Brand Awareness,Instagram,Paid Social,Landing Page,190,116,8,38.78,859.74
+2026-02-08,Seasonal Promotion,Instagram,Paid Social,Product Video,314,70,3,79.04,211.81
+2026-02-09,Seasonal Promotion,Instagram,Paid Social,Social Post,677,141,3,272.87,302.39
+2026-02-10,Seasonal Promotion,Instagram,Paid Social,Email Newsletter,214,79,1,79.45,92.17
+2026-02-11,Lead Generation,Email,Email,Blog Article,364,95,13,96.86,1921.29
+2026-02-12,Lead Generation,Email,Email,Landing Page,288,119,4,56.45,550.03
+2026-02-13,Seasonal Promotion,Email,Email,Email Newsletter,332,161,3,303.67,163.34
+2026-02-14,Product Launch,Email,Email,Product Video,313,119,7,236.97,448.99
+2026-02-15,Lead Generation,Email,Email,Product Video,358,84,5,280.3,780.82
+2026-02-16,Seasonal Promotion,Instagram,Paid Social,Product Video,879,206,13,278.53,1580.25
+2026-02-17,Product Launch,Email,Email,Landing Page,141,41,4,214.1,573.65
+2026-02-18,Brand Awareness,YouTube,Video,Product Video,806,192,17,130.81,833.1
+2026-02-19,Lead Generation,Email,Email,Blog Article,887,302,12,82.35,1790.15
+2026-02-20,Product Launch,Google,CPC,Social Post,768,187,21,385.89,2912.58
+2026-02-21,Lead Generation,Google,CPC,Email Newsletter,136,83,5,336.54,481.08
+2026-02-22,Product Launch,Google,CPC,Product Video,891,320,11,311.09,1247.67
+2026-02-23,Lead Generation,Email,Email,Social Post,417,297,26,176.41,1949.55
+2026-02-24,Brand Awareness,Instagram,Paid Social,Email Newsletter,658,462,32,301.27,3524.38
+2026-02-25,Seasonal Promotion,Google,CPC,Landing Page,619,326,11,218.14,902.01
+2026-02-26,Product Launch,Email,Email,Product Video,535,275,5,111.91,319.69
+2026-02-27,Seasonal Promotion,Instagram,Paid Social,Landing Page,89,63,2,415.19,211.13
+2026-02-28,Product Launch,Instagram,Paid Social,Email Newsletter,884,221,11,18.86,1514.57
+2026-03-01,Lead Generation,Instagram,Paid Social,Email Newsletter,533,322,31,326.8,2460.2
+2026-03-02,Seasonal Promotion,YouTube,Video,Landing Page,883,566,53,108.53,1906.66
+2026-03-03,Brand Awareness,Google,CPC,Product Video,781,200,7,191.77,395.71
+2026-03-04,Brand Awareness,Google,CPC,Email Newsletter,831,491,11,361.74,808.94
+2026-03-05,Seasonal Promotion,Google,CPC,Blog Article,393,141,8,225.15,985.37
+2026-03-06,Lead Generation,Google,CPC,Email Newsletter,126,86,6,147.32,713.68
+2026-03-07,Seasonal Promotion,YouTube,Video,Product Video,592,334,32,448.05,3394.31
+2026-03-08,Brand Awareness,Facebook,Paid Social,Landing Page,758,209,2,329.16,164.39
+2026-03-09,Brand Awareness,Google,CPC,Social Post,500,177,8,16.73,1078.46
+2026-03-10,Seasonal Promotion,Google,CPC,Product Video,882,317,8,120.82,351.01
+2026-03-11,Brand Awareness,Email,Email,Product Video,330,76,2,351.3,87.86
+2026-03-12,Lead Generation,Facebook,Paid Social,Social Post,521,150,18,182.84,2322.96
+2026-03-13,Brand Awareness,Google,CPC,Blog Article,605,191,9,243.36,624.81
+2026-03-14,Seasonal Promotion,Instagram,Paid Social,Email Newsletter,161,115,8,23.01,1329.9
+2026-03-15,Lead Generation,Instagram,Paid Social,Product Video,425,176,19,366.44,2071.66
+2026-03-16,Product Launch,Facebook,Paid Social,Social Post,101,48,4,325.19,460.85
+2026-03-17,Seasonal Promotion,Email,Email,Product Video,784,328,11,285.02,1219.79
+2026-03-18,Lead Generation,YouTube,Video,Blog Article,516,334,27,197.84,2730.89
+2026-03-19,Product Launch,Facebook,Paid Social,Social Post,304,106,9,303.01,807.36
+2026-03-20,Seasonal Promotion,Facebook,Paid Social,Product Video,819,322,23,396.16,2036.0
+2026-03-21,Lead Generation,Facebook,Paid Social,Landing Page,771,206,14,443.82,1954.41
+2026-03-22,Product Launch,Google,CPC,Social Post,499,241,6,288.35,592.75
+2026-03-23,Seasonal Promotion,Email,Email,Email Newsletter,295,155,7,36.03,642.58
+2026-03-24,Product Launch,Google,CPC,Email Newsletter,181,108,3,273.25,114.62
+2026-03-25,Product Launch,Google,CPC,Landing Page,332,169,13,320.88,1760.77
+2026-03-26,Lead Generation,Instagram,Paid Social,Landing Page,731,330,30,448.5,5008.87
+2026-03-27,Lead Generation,Facebook,Paid Social,Blog Article,773,179,13,301.52,1232.09
+2026-03-28,Lead Generation,Google,CPC,Product Video,840,345,21,235.12,2283.23
+2026-03-29,Brand Awareness,Google,CPC,Social Post,570,324,27,66.72,3925.92
+2026-03-30,Product Launch,Google,CPC,Social Post,336,150,7,172.34,433.38
+2026-03-31,Brand Awareness,Instagram,Paid Social,Blog Article,828,291,23,211.84,3577.25
